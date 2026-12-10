@@ -1,0 +1,102 @@
+[
+  {
+    "codigo": "0000168178238",
+    "nombre": "Mcvitie's, mini gingerbread men, milk chocolate",
+    "marca": "Mcvitie's",
+    "nutrientes": {
+      "energy-kcal": 480.0,
+      "sugars": 38.6,
+      "proteins": 5.8
+    }
+  },
+  {
+    "codigo": "0000127534587",
+    "nombre": "Lithuanian Rye Bread",
+    "marca": "Today's Temptations",
+    "nutrientes": {
+      "sugars": 15.39,
+      "proteins": 9.23,
+      "energy-kcal": 332.42
+    }
+  },
+  {
+    "codigo": "0000111301263",
+    "nombre": "Canola harvest, buttery spread, with flaxseed oil",
+    "marca": "Canola Harvest",
+    "nutrientes": {
+      "proteins": 0.0,
+      "sugars": 0.0,
+      "energy-kcal": 571.0
+    }
+  },
+  {
+    "codigo": "0000171812457",
+    "nombre": "Glaces vegetales des alpes",
+    "marca": null,
+    "nutrientes": {
+      "energy-kcal": 200.0,
+      "proteins": 2.22,
+      "sugars": 26.6
+    }
+  },
+  {
+    "codigo": "0000159487776",
+    "nombre": "Magic Stars Chocolates",
+    "marca": "Milkyway",
+    "nutrientes": {
+      "sugars": 53.6,
+      "energy-kcal": 217.0,
+      "proteins": 6.4
+    }
+  },
+  {
+    "codigo": "0000168175589",
+    "nombre": "Mcvitie's, digestives cheesecake, lemon",
+    "marca": "Mcvitie's",
+    "nutrientes": {
+      "proteins": 7.1,
+      "energy-kcal": 509.0,
+      "sugars": 30.3
+    }
+  },
+  {
+    "codigo": "0000197571406",
+    "nombre": "Puppodums",
+    "marca": "Sharwood's",
+    "nutrientes": {
+      "sugars": 0.6,
+      "proteins": 21.9,
+      "energy-kcal": 183.0
+    }
+  },
+  {
+    "codigo": "0000159479269",
+    "nombre": "Magic Stars Chocolates",
+    "marca": "Milkyway",
+    "nutrientes": {
+      "sugars": 53.6,
+      "proteins": 6.4,
+      "energy-kcal": 217.0
+    }
+  },
+  {
+    "codigo": "0000101209159",
+    "nombre": "Véritable pâte à tartiner noisettes chocolat noir",
+    "marca": "Bovetti",
+    "nutrientes": {
+      "sugars": 32.0,
+      "proteins": 8.0,
+      "energy-kcal": 617.0
+    }
+  },
+  {
+    "codigo": "0000111301201",
+    "nombre": "Canola Harvest® Original Vegetable Oil Spread Tub",
+    "marca": "Canola Harvest",
+    "nutrientes": {
+      "proteins": 0.0,
+      "sugars": 0.0,
+      "energy-kcal": 4590.0
+    }
+  }
+]

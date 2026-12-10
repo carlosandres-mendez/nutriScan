@@ -1,0 +1,111 @@
+Cargando tokenizador...
+Cargando modelo original...
+Configurando LoRA...
+trainable params: 1,146,880 || all params: 597,196,800 || trainable%: 0.1920
+
+=== INICIO DEL ENTRENAMIENTO ===
+Ejemplos: 24
+Epocas: 3
+Pasos totales: 72
+Epoch 1/3 | Step 1/72 | Loss=4.1757 | Time=5.22s
+Epoch 1/3 | Step 2/72 | Loss=4.6708 | Time=3.06s
+Epoch 1/3 | Step 3/72 | Loss=1.6481 | Time=2.32s
+Epoch 1/3 | Step 4/72 | Loss=2.4620 | Time=2.73s
+Epoch 1/3 | Step 5/72 | Loss=2.0486 | Time=1.91s
+Epoch 1/3 | Step 6/72 | Loss=2.2412 | Time=2.31s
+Epoch 1/3 | Step 7/72 | Loss=2.5422 | Time=2.31s
+Epoch 1/3 | Step 8/72 | Loss=1.5022 | Time=2.14s
+Epoch 1/3 | Step 9/72 | Loss=1.8446 | Time=2.30s
+Epoch 1/3 | Step 10/72 | Loss=1.9228 | Time=2.04s
+Epoch 1/3 | Step 11/72 | Loss=1.4253 | Time=4.59s
+Epoch 1/3 | Step 12/72 | Loss=1.4974 | Time=2.62s
+Epoch 1/3 | Step 13/72 | Loss=1.4130 | Time=2.83s
+Epoch 1/3 | Step 14/72 | Loss=3.1780 | Time=3.79s
+Epoch 1/3 | Step 15/72 | Loss=1.1083 | Time=2.34s
+Epoch 1/3 | Step 16/72 | Loss=1.4637 | Time=2.41s
+Epoch 1/3 | Step 17/72 | Loss=1.5462 | Time=2.26s
+Epoch 1/3 | Step 18/72 | Loss=1.7754 | Time=2.64s
+Epoch 1/3 | Step 19/72 | Loss=1.3271 | Time=2.51s
+Epoch 1/3 | Step 20/72 | Loss=2.3364 | Time=2.27s
+Epoch 1/3 | Step 21/72 | Loss=1.7506 | Time=2.25s
+Epoch 1/3 | Step 22/72 | Loss=1.3638 | Time=2.51s
+Epoch 1/3 | Step 23/72 | Loss=1.6288 | Time=2.34s
+Epoch 1/3 | Step 24/72 | Loss=1.4987 | Time=2.03s
+Epoch 1 Mean loss=2.0155
+Epoch 2/3 | Step 25/72 | Loss=1.5418 | Time=2.16s
+Epoch 2/3 | Step 26/72 | Loss=1.4097 | Time=2.02s
+Epoch 2/3 | Step 27/72 | Loss=1.0651 | Time=2.30s
+Epoch 2/3 | Step 28/72 | Loss=1.2596 | Time=2.31s
+Epoch 2/3 | Step 29/72 | Loss=1.2226 | Time=2.40s
+Epoch 2/3 | Step 30/72 | Loss=1.4187 | Time=2.46s
+Epoch 2/3 | Step 31/72 | Loss=1.1456 | Time=2.20s
+Epoch 2/3 | Step 32/72 | Loss=1.6843 | Time=2.22s
+Epoch 2/3 | Step 33/72 | Loss=1.3809 | Time=2.26s
+Epoch 2/3 | Step 34/72 | Loss=1.0687 | Time=2.22s
+Epoch 2/3 | Step 35/72 | Loss=0.9280 | Time=2.25s
+Epoch 2/3 | Step 36/72 | Loss=0.8001 | Time=2.29s
+Epoch 2/3 | Step 37/72 | Loss=2.8285 | Time=2.38s
+Epoch 2/3 | Step 38/72 | Loss=1.6232 | Time=3.19s
+Epoch 2/3 | Step 39/72 | Loss=0.9950 | Time=2.24s
+Epoch 2/3 | Step 40/72 | Loss=1.1972 | Time=2.25s
+Epoch 2/3 | Step 41/72 | Loss=1.2433 | Time=2.09s
+Epoch 2/3 | Step 42/72 | Loss=1.6060 | Time=2.19s
+Epoch 2/3 | Step 43/72 | Loss=0.9010 | Time=2.30s
+Epoch 2/3 | Step 44/72 | Loss=1.4308 | Time=2.22s
+Epoch 2/3 | Step 45/72 | Loss=1.3072 | Time=2.19s
+Epoch 2/3 | Step 46/72 | Loss=1.6076 | Time=2.24s
+Epoch 2/3 | Step 47/72 | Loss=1.0983 | Time=2.44s
+Epoch 2/3 | Step 48/72 | Loss=1.4465 | Time=2.06s
+Epoch 2 Mean loss=1.3421
+Epoch 3/3 | Step 49/72 | Loss=1.3321 | Time=2.12s
+Epoch 3/3 | Step 50/72 | Loss=0.7631 | Time=2.17s
+Epoch 3/3 | Step 51/72 | Loss=1.4808 | Time=2.06s
+Epoch 3/3 | Step 52/72 | Loss=0.7116 | Time=2.29s
+Epoch 3/3 | Step 53/72 | Loss=1.5563 | Time=2.13s
+Epoch 3/3 | Step 54/72 | Loss=1.3382 | Time=2.10s
+Epoch 3/3 | Step 55/72 | Loss=1.1338 | Time=1.98s
+Epoch 3/3 | Step 56/72 | Loss=1.3136 | Time=2.40s
+Epoch 3/3 | Step 57/72 | Loss=0.9571 | Time=2.16s
+Epoch 3/3 | Step 58/72 | Loss=1.3490 | Time=2.16s
+Epoch 3/3 | Step 59/72 | Loss=1.2373 | Time=2.25s
+Epoch 3/3 | Step 60/72 | Loss=1.1888 | Time=2.16s
+Epoch 3/3 | Step 61/72 | Loss=1.6068 | Time=2.05s
+Epoch 3/3 | Step 62/72 | Loss=0.9487 | Time=2.00s
+Epoch 3/3 | Step 63/72 | Loss=0.6926 | Time=2.35s
+Epoch 3/3 | Step 64/72 | Loss=1.5524 | Time=2.19s
+Epoch 3/3 | Step 65/72 | Loss=0.8541 | Time=2.29s
+Epoch 3/3 | Step 66/72 | Loss=0.8151 | Time=2.28s
+Epoch 3/3 | Step 67/72 | Loss=0.8977 | Time=2.13s
+Epoch 3/3 | Step 68/72 | Loss=1.8257 | Time=2.14s
+Epoch 3/3 | Step 69/72 | Loss=0.6754 | Time=2.12s
+Epoch 3/3 | Step 70/72 | Loss=1.2470 | Time=2.11s
+Epoch 3/3 | Step 71/72 | Loss=1.2791 | Time=2.16s
+Epoch 3/3 | Step 72/72 | Loss=3.0693 | Time=2.08s
+Epoch 3 Mean loss=1.2427
+
+=== ENTRENAMIENTO FINALIZADO ===
+Adaptador: models/qwen3-food-lora
+Tiempo total: 171.4 segundos
+	Command being timed: "python -u train_lora.py"
+	User time (seconds): 976.10
+	System time (seconds): 31.71
+	Percent of CPU this job got: 550%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:03.16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4798916
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1665
+	Minor (reclaiming a frame) page faults: 4299244
+	Voluntary context switches: 18880
+	Involuntary context switches: 2010
+	Swaps: 0
+	File system inputs: 596728
+	File system outputs: 120240
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,281 @@
+
+============================================================
+DATASET: train.jsonl
+============================================================
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de energía del producto Mcvitie's, mini gingerbread men, milk chocolate (código 0000168178238) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 480 kcal
+Modelo base: Valor: 100 kcal / 100 g
+Modelo LoRA: 200 kcal
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de azúcar del producto Mcvitie's, mini gingerbread men, milk chocolate (código 0000168178238) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 38.6 g
+Modelo base: 100 g: 10 g de azúcar
+Modelo LoRA: 50 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de proteínas del producto Mcvitie's, mini gingerbread men, milk chocolate (código 0000168178238) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 5.8 g
+Modelo base: 100 g: 10 g de proteínas.
+Modelo LoRA: 5.3 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de azúcar del producto Lithuanian Rye Bread (código 0000127534587) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 15.39 g
+Modelo base: 100 g: 12,75 g de azúcar
+Modelo LoRA: 53.6 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de proteínas del producto Lithuanian Rye Bread (código 0000127534587) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 9.23 g
+Modelo base: 100 g: 12,5 g / 100 ml: 12,5 g
+Modelo LoRA: 6.4 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de energía del producto Lithuanian Rye Bread (código 0000127534587) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 332.42 kcal
+Modelo base: Valor: 1.27534587 kJ/g, unidad: kJ/g
+Modelo LoRA: 180 kcal
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de proteínas del producto Canola harvest, buttery spread, with flaxseed oil (código 0000111301263) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 0 g
+Modelo base: Valor: 100 g; unidad: g
+Modelo LoRA: 5.3 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de azúcar del producto Canola harvest, buttery spread, with flaxseed oil (código 0000111301263) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 0 g
+Modelo base: - Valor: 10 g / 100 g
+Modelo LoRA: 50 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de energía del producto Canola harvest, buttery spread, with flaxseed oil (código 0000111301263) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 571 kcal
+Modelo base: Valor: 120 kJ/g, unidad: g
+Modelo LoRA: 180 kcal
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de energía del producto Glaces vegetales des alpes (código 0000171812457) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 200 kcal
+Modelo base: Valor: 100 kcal / 100 g
+Modelo LoRA: 200 kcal
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de proteínas del producto Glaces vegetales des alpes (código 0000171812457) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 2.22 g
+Modelo base: Valor: 100 g; unidad: g.
+Modelo LoRA: 5.6 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de azúcar del producto Glaces vegetales des alpes (código 0000171812457) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 26.6 g
+Modelo base: - Valor: 100 g de azúcar; unidad: g.
+Modelo LoRA: 50.6 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de azúcar del producto Magic Stars Chocolates (código 0000159487776) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 53.6 g
+Modelo base: 100 g: 12.5 g de azúcar
+Modelo LoRA: 53.6 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de energía del producto Magic Stars Chocolates (código 0000159487776) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 217 kcal
+Modelo base: Valor: 1200 kJ/kg, unidad: kg.
+Modelo LoRA: 217 kcal
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de proteínas del producto Magic Stars Chocolates (código 0000159487776) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 6.4 g
+Modelo base: Valor: 100 g; unidad: g
+Modelo LoRA: 5.3 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de proteínas del producto Mcvitie's, digestives cheesecake, lemon (código 0000168175589) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 7.1 g
+Modelo base: - Valor: 100 g: 10,000 g/g  
+- Valor: 100 ml: 10,
+Modelo LoRA: 5.3 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de energía del producto Mcvitie's, digestives cheesecake, lemon (código 0000168175589) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 509 kcal
+Modelo base: 0.000000000000000000000000000000
+Modelo LoRA: 217 kcal
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de azúcar del producto Mcvitie's, digestives cheesecake, lemon (código 0000168175589) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 30.3 g
+Modelo base: - Valor: 10 g  
+- Unidad: g/100 g
+Modelo LoRA: 50 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de azúcar del producto Puppodums (código 0000197571406) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 0.6 g
+Modelo base: - Valor: 100 g: 10 g  
+- Valor: 100 ml: 10 g
+Modelo LoRA: 50.6 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de proteínas del producto Puppodums (código 0000197571406) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 21.9 g
+Modelo base: - Valor: 100 g: 10.000 g/g  
+- Valor: 100 ml: 10.
+Modelo LoRA: 5.4 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de energía del producto Puppodums (código 0000197571406) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 183 kcal
+Modelo base: Valor: 100 kcal / 100 g
+Modelo LoRA: 217 kcal
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de azúcar del producto Magic Stars Chocolates (código 0000159479269) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 53.6 g
+Modelo base: 100 g: 10 g de azúcar
+Modelo LoRA: 53.6 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de proteínas del producto Magic Stars Chocolates (código 0000159479269) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 6.4 g
+Modelo base: Valor: 100 g; unidad: g
+Modelo LoRA: 5.3 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: ¿Cuál es el contenido de energía del producto Magic Stars Chocolates (código 0000159479269) por 100 g o 100 ml? Responde únicamente con valor y unidad.
+Esperada: 217 kcal
+Modelo base: Valor: 1200 kJ/kg, unidad: kg.
+Modelo LoRA: 217 kcal
+
+=== RESULTADOS ===
+Base: 0/24 (0.00%)
+LoRA: 5/24 (20.83%)
+
+============================================================
+DATASET: test_seen.jsonl
+============================================================
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: Indica el contenido de energía de Mcvitie's, mini gingerbread men, milk chocolate (código 0000168178238) por 100 g o 100 ml. Responde únicamente con valor y unidad.
+Esperada: 480 kcal
+Modelo base: 0.3581782382382382 J/g
+Modelo LoRA: 200 kcal
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: Indica el contenido de azúcar de Mcvitie's, mini gingerbread men, milk chocolate (código 0000168178238) por 100 g o 100 ml. Responde únicamente con valor y unidad.
+Esperada: 38.6 g
+Modelo base: 100 g: 100 g de azúcar de Mcvitie's, mini gingerbread men, milk chocolate (código 0
+Modelo LoRA: 50 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: Indica el contenido de proteínas de Mcvitie's, mini gingerbread men, milk chocolate (código 0000168178238) por 100 g o 100 ml. Responde únicamente con valor y unidad.
+Esperada: 5.8 g
+Modelo base: 100 g: 100 g de proteínas de Mcvitie's, mini gingerbread men, milk chocolate (código 0
+Modelo LoRA: 50 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: Indica el contenido de azúcar de Lithuanian Rye Bread (código 0000127534587) por 100 g o 100 ml. Responde únicamente con valor y unidad.
+Esperada: 15.39 g
+Modelo base: 100 g: 12,75 g (azúcar)
+Modelo LoRA: 50 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: Indica el contenido de proteínas de Lithuanian Rye Bread (código 0000127534587) por 100 g o 100 ml. Responde únicamente con valor y unidad.
+Esperada: 9.23 g
+Modelo base: 100 g: 12,7534587 g/mol
+Modelo LoRA: 5.36 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: Indica el contenido de energía de Lithuanian Rye Bread (código 0000127534587) por 100 g o 100 ml. Responde únicamente con valor y unidad.
+Esperada: 332.42 kcal
+Modelo base: - Valor: 1.266 kJ/g  
+- Unidad: kJ/g
+Modelo LoRA: 236 kcal
+
+=== RESULTADOS ===
+Base: 0/6 (0.00%)
+LoRA: 0/6 (0.00%)
+
+============================================================
+DATASET: test_unseen.jsonl
+============================================================
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: Indica el contenido de azúcar de Véritable pâte à tartiner noisettes chocolat noir (código 0000101209159) por 100 g o 100 ml. Responde únicamente con valor y unidad.
+Esperada: 32 g
+Modelo base: Valor: 100 g; Unidad: g
+Modelo LoRA: 100 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: Indica el contenido de proteínas de Véritable pâte à tartiner noisettes chocolat noir (código 0000101209159) por 100 g o 100 ml. Responde únicamente con valor y unidad.
+Esperada: 8 g
+Modelo base: Valor: 100 g; Unidad: g.
+Modelo LoRA: 100 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: Indica el contenido de energía de Véritable pâte à tartiner noisettes chocolat noir (código 0000101209159) por 100 g o 100 ml. Responde únicamente con valor y unidad.
+Esperada: 617 kcal
+Modelo base: Valor: 120 kcal / 100 g
+Modelo LoRA: 200 kcal
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: Indica el contenido de proteínas de Canola Harvest® Original Vegetable Oil Spread Tub (código 0000111301201) por 100 g o 100 ml. Responde únicamente con valor y unidad.
+Esperada: 0 g
+Modelo base: Valor: 100 g; unidad: g
+Modelo LoRA: 100 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: Indica el contenido de azúcar de Canola Harvest® Original Vegetable Oil Spread Tub (código 0000111301201) por 100 g o 100 ml. Responde únicamente con valor y unidad.
+Esperada: 0 g
+Modelo base: 100 g: 10 g
+Modelo LoRA: 58.6 g
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+Pregunta: Indica el contenido de energía de Canola Harvest® Original Vegetable Oil Spread Tub (código 0000111301201) por 100 g o 100 ml. Responde únicamente con valor y unidad.
+Esperada: 4590 kcal
+Modelo base: 100 g: 120 kcal/100 ml
+Modelo LoRA: 180 kcal
+
+=== RESULTADOS ===
+Base: 0/6 (0.00%)
+LoRA: 0/6 (0.00%)
