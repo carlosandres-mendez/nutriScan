@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo.png" alt="NutriScan logo" width="180"></p>
+
 # Food Nutrition QA with Qwen3-0.6B and LoRA
 
 A small-scale, reproducible experiment in parameter-efficient fine-tuning for food nutrition question answering on limited computational resources.
