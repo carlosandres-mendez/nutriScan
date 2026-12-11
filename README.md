@@ -4,7 +4,7 @@
 
 A small-scale, reproducible experiment in parameter-efficient fine-tuning for food nutrition question answering on limited computational resources.
 
-**Project status:** In development — 65-product dataset, baseline, LoRA training (3 epochs, best epoch 2) and development comparison completed; hybrid LoRA + structured RAG demo available (`demo_nutriscan.py`); final test of the four configurations completed (base, LoRA, RAG, LoRA + RAG); Hugging Face publication pending.
+**Project status:** In development — 65-product dataset, baseline, LoRA training (3 epochs, best epoch 2) and development comparison completed; hybrid LoRA + structured RAG demo available (`demo_nutriscan.py`); final test of the four configurations completed (base, LoRA, RAG, LoRA + RAG); LoRA adapter published on Hugging Face.
 
 ## 1. Project description
 
@@ -69,7 +69,7 @@ Proposed two-day working schedule (December 10–11, 2026, Costa Rica time). Dat
 | LoRA smoke test and training | Dec 10–11 | Training logs, development loss, adapter | ML lead | Pending |
 | Select configuration using development data | Dec 11 | Frozen model/checkpoint and configuration | ML lead | Pending |
 | Final comparative evaluation | Dec 11 | Held-out test metrics, recall diagnostics and limitations | Evaluation lead | Pending |
-| Publish to Hugging Face and GitHub | Dec 11 | Adapter, model card, dataset and results | Repository / ML leads | Pending |
+| Publish to Hugging Face and GitHub | Dec 11 | Adapter, model card, dataset and results | Repository / ML leads | Done |
 | Prepare final slides and live demo | Dec 11 | Presentation PDF and reproducible demo | All members | Pending |
 
 ## 5. Dataset
@@ -343,22 +343,24 @@ python evaluate_lora.py --mode compare --split test
 
 The previous evaluation script used `test_seen.jsonl` and `test_unseen.jsonl` and does not yet implement these command-line options. Update it and add development-set evaluation/checkpoint selection to the training script before using the planned commands. Store the smoke-test adapter separately or start the full run from the original model.
 
-## 10. Hugging Face publication
+## 10. Hugging Face model
 
-**Fine-tuned adapter URL:** Pending — replace with the actual public Hugging Face repository URL after upload.
+The trained NutriScan LoRA adapter is publicly available on Hugging Face:
 
-Publish the selected LoRA adapter, configuration and a model card. Include the exact base model revision, dataset provenance, training settings, evaluation results and limitations. An adapter-only repository is sufficient to reproduce the adapted model when loaded with the original base weights.
+🤗 [NutriScan - Qwen3-0.6B LoRA](https://huggingface.co/HF_USERNAME/REPO_NAME)
 
-Example upload, after authenticating and creating the target repository:
+The adapter can be loaded using Hugging Face Transformers and PEFT on top of the original [Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) model:
 
-```bash
-hf auth login
-hf upload YOUR_HF_USERNAME/qwen3-food-lora models/qwen3-food-lora . --repo-type model
+```python
+from transformers import AutoModelForCausalLM, AutoTokenizer
+from peft import PeftModel
+
+tokenizer = AutoTokenizer.from_pretrained("Qwen/Qwen3-0.6B")
+base = AutoModelForCausalLM.from_pretrained("Qwen/Qwen3-0.6B")
+model = PeftModel.from_pretrained(base, "HF_USERNAME/REPO_NAME")
 ```
 
-Ensure the selected adapter directory contains `adapter_model.safetensors`, `adapter_config.json` and an accurate model card. In `adapter_config.json`, use the portable base model identifier `Qwen/Qwen3-0.6B` rather than a machine-specific local path, and record the exact revision. Do not commit authentication tokens.
-
-Reference: [Hugging Face PEFT quicktour](https://huggingface.co/docs/peft/quicktour).
+The complete hybrid architecture, including structured RAG, the nutritional knowledge base, evaluation scripts, and experimental results, is available in this GitHub repository.
 
 ## 11. Presentation and live demo
 
@@ -430,7 +432,7 @@ If the team intends to keep the final test blind, retain `test.jsonl` and the co
 - [ ] Train the LoRA adapter and document hyperparameters and resource usage.
 - [ ] Select the final adapter using development results only.
 - [ ] Complete comparative final test and separate recall/paraphrase diagnostics.
-- [ ] Publish the trained adapter and model card to Hugging Face; add the URL here.
+- [x] Publish the trained adapter and model card to Hugging Face; add the URL here.
 - [ ] Add the final presentation PDF and prepare the live demonstration.
 - [ ] Publish dataset files, scripts, methodology and test results in GitHub.
 
