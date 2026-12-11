@@ -1,188 +1,135 @@
+#!/usr/bin/env python3
+"""Generate 65 distinct product QA examples: 40 train, 5 dev, 20 test."""
+import argparse
+from collections import Counter
 import json
 import math
+from pathlib import Path
 import random
-import pyarrow.parquet as pq
+import re
+import unicodedata
 
-NUM_PRODUCTOS = 10
-MAX_ROW_GROUPS = 50
+COUNTS = {'train': 40, 'dev': 5, 'test': 20}
+RANGES = {'energy-kcal': (0, 900), 'proteins': (0, 100), 'sugars': (0, 100)}
+COLUMNS = ['code', 'product_name', 'brands', 'nutriments', 'obsolete', 'no_nutrition_data']
 
-pf = pq.ParquetFile("food.parquet")
 
-nutrientes = {
-    "proteins": ("proteínas", "g"),
-    "sugars": ("azúcar", "g"),
-    "energy-kcal": ("energía", "kcal")
-}
+def normalize_name(name):
+    name = unicodedata.normalize('NFKD', name.casefold())
+    name = ''.join(c for c in name if not unicodedata.combining(c))
+    return ' '.join(re.sub(r'[\W_]+', ' ', name).split())
 
-productos = []
-codigos = set()
-examinados = 0
 
-for batch in pf.iter_batches(
-    batch_size=1024,
-    columns=[
-        "code",
-        "product_name",
-        "brands",
-        "nutriments",
-        "obsolete"
-    ],
-    row_groups=range(
-        min(MAX_ROW_GROUPS, pf.num_row_groups)
-    )
-):
-    for row in batch.to_pylist():
-        examinados += 1
-
-        codigo = row["code"]
-
-        if not codigo or codigo in codigos:
+def select_product(row, rg, codes, names, stats):
+    code = (row.get('code') or '').strip()
+    if not code or not re.fullmatch(r'[0-9]+', code):
+        stats['invalid_code'] += 1
+        return None
+    if row.get('obsolete') or row.get('no_nutrition_data'):
+        stats['obsolete_or_no_nutrition'] += 1
+        return None
+    translations = {n.get('lang'): ' '.join(n['text'].split())
+                    for n in row.get('product_name') or [] if n and n.get('text') and n['text'].strip()}
+    name = (translations.get('es') or translations.get('en') or translations.get('main')
+            or next(iter(translations.values()), None))
+    if not name or len(name) > 160 or not normalize_name(name):
+        stats['invalid_name'] += 1
+        return None
+    key = normalize_name(name)
+    if code in codes or key in names:
+        stats['duplicates'] += 1
+        return None
+    nutrients = {}
+    for n in row.get('nutriments') or []:
+        if not n or n.get('name') not in RANGES:
             continue
-
-        if row["obsolete"]:
+        k, v = n['name'], n.get('100g')
+        if v is None or not math.isfinite(v):
             continue
+        lo, hi = RANGES[k]
+        if not lo <= v <= hi:
+            stats['implausible_values'] += 1
+            return None
+        if k in nutrients and not math.isclose(nutrients[k], v, abs_tol=0.0001):
+            stats['conflicting_values'] += 1
+            return None
+        nutrients[k] = float(v)
+    if set(nutrients) != set(RANGES):
+        stats['missing_nutrients'] += 1
+        return None
+    return {'codigo': code, 'nombre': name, 'marca': row.get('brands'),
+            'nutrientes': {k: round(v, 2) for k, v in nutrients.items()}, 'row_group': rg}
 
-        nombres = {
-            n["lang"]: n["text"]
-            for n in row["product_name"] or []
-            if n and n.get("text")
-        }
 
-        nombre = (
-            nombres.get("es")
-            or nombres.get("en")
-            or nombres.get("main")
-            or next(iter(nombres.values()), None)
-        )
+def example(p):
+    n = p['nutrientes']
+    question = ('¿Cuáles son los valores de energía, proteínas y azúcar del producto '
+                f'{p["nombre"]} (código {p["codigo"]}) por 100 g o 100 ml?')
+    answer = (f'Energía: {n["energy-kcal"]:g} kcal; '
+              f'proteínas: {n["proteins"]:g} g; azúcar: {n["sugars"]:g} g.')
+    return {'messages': [{'role': 'user', 'content': question}, {'role': 'assistant', 'content': answer}]}
 
-        if not nombre or len(nombre) > 160:
-            continue
 
-        valores = {}
-
-        for n in row["nutriments"] or []:
-            if not n:
-                continue
-
-            clave = n.get("name")
-            valor = n.get("100g")
-
-            if (
-                clave in nutrientes
-                and valor is not None
-                and math.isfinite(valor)
-                and valor >= 0
-            ):
-                valores[clave] = round(valor, 2)
-
-        if not all(k in valores for k in nutrientes):
-            continue
-
-        productos.append({
-            "codigo": codigo,
-            "nombre": nombre,
-            "marca": row["brands"],
-            "nutrientes": valores
-        })
-
-        codigos.add(codigo)
-
-        if len(productos) >= NUM_PRODUCTOS:
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--input', default='food.parquet')
+    parser.add_argument('--seed', type=int, default=42)
+    parser.add_argument('--max-row-groups', type=int, default=200)
+    args = parser.parse_args()
+    if args.max_row_groups < 65:
+        parser.error('--max-row-groups must be at least 65')
+    import pyarrow.parquet as pq
+    pf = pq.ParquetFile(args.input)
+    missing = set(COLUMNS) - set(pf.schema_arrow.names)
+    if missing:
+        raise ValueError(f'Missing columns: {sorted(missing)}')
+    print(f'Registros originales: {pf.metadata.num_rows:,}\nRow groups: {pf.num_row_groups}')
+    rng = random.Random(args.seed)
+    groups = list(range(pf.num_row_groups))
+    rng.shuffle(groups)
+    products, codes, names = [], set(), set()
+    stats = Counter()
+    for rg in groups[:args.max_row_groups]:
+        stats['row_groups_examined'] += 1
+        selected = False
+        for batch in pf.iter_batches(batch_size=1024, columns=COLUMNS, row_groups=[rg]):
+            rows = batch.to_pylist()
+            rng.shuffle(rows)
+            for row in rows:
+                stats['examined'] += 1
+                product = select_product(row, rg, codes, names, stats)
+                if product is None:
+                    continue
+                products.append(product)
+                codes.add(product['codigo'])
+                names.add(normalize_name(product['nombre']))
+                selected = True
+                break
+            if selected:
+                break
+        if len(products) == sum(COUNTS.values()):
             break
-
-    if len(productos) >= NUM_PRODUCTOS:
-        break
-
-if len(productos) < NUM_PRODUCTOS:
-    raise SystemExit(
-        "No se encontraron suficientes productos."
-    )
-
-random.Random(42).shuffle(productos)
-
-with open("food_sample_lora.json", "w", encoding="utf-8") as f:
-    json.dump(
-        productos, f,
-        ensure_ascii=False,
-        indent=2
-    )
-
-
-def generar_ejemplos(productos, variante=False):
-    ejemplos = []
-
-    for p in productos:
-        producto = (
-            f'{p["nombre"]} '
-            f'(código {p["codigo"]})'
-        )
-
-        for clave, valor in p["nutrientes"].items():
-
-            nutriente, unidad = nutrientes[clave]
-
-            if variante:
-                pregunta = (
-                    f"Indica el contenido de {nutriente} "
-                    f"de {producto} por 100 g o 100 ml. "
-                    "Responde únicamente con valor y unidad."
-                )
-            else:
-                pregunta = (
-                    f"¿Cuál es el contenido de {nutriente} "
-                    f"del producto {producto} "
-                    "por 100 g o 100 ml? "
-                    "Responde únicamente con valor y unidad."
-                )
-
-            respuesta = f"{valor:g} {unidad}"
-
-            ejemplos.append({
-                "messages": [
-                    {
-                        "role": "user",
-                        "content": pregunta
-                    },
-                    {
-                        "role": "assistant",
-                        "content": respuesta
-                    }
-                ]
-            })
-
-    return ejemplos
+    if len(products) != sum(COUNTS.values()):
+        raise SystemExit(f'Only {len(products)} valid products; increase --max-row-groups. No outputs written.')
+    assert len(codes) == len(names) == 65
+    random.Random(args.seed).shuffle(products)
+    start = 0
+    outputs = {}
+    for split, count in COUNTS.items():
+        rows = products[start:start+count]
+        start += count
+        for row in rows:
+            row['split'] = split
+        outputs[f'{split}.jsonl'] = ''.join(json.dumps(example(p), ensure_ascii=False, allow_nan=False)+'\n' for p in rows)
+    outputs['food_sample_lora.json'] = json.dumps(products, ensure_ascii=False, indent=2, allow_nan=False)+'\n'
+    for path, data in outputs.items():
+        Path(path).write_text(data, encoding='utf-8')
+    for split, count in COUNTS.items():
+        print(f'{split}.jsonl: {count} ejemplos')
+    print(f'Productos seleccionados: {len(products)}\nCódigos distintos: {len(codes)}\nNombres normalizados distintos: {len(names)}')
+    print(f'Semilla: {args.seed}\nEstadísticas: {dict(stats)}')
+    print('Dataset generado correctamente.')
 
 
-def guardar_jsonl(archivo, ejemplos):
-    with open(archivo, "w", encoding="utf-8") as f:
-        for ejemplo in ejemplos:
-            f.write(
-                json.dumps(
-                    ejemplo,
-                    ensure_ascii=False
-                ) + "\n"
-            )
-
-    print(f"{archivo}: {len(ejemplos)} ejemplos")
-
-
-train = productos[:8]
-test = productos[8:]
-
-guardar_jsonl(
-    "train.jsonl",
-    generar_ejemplos(train)
-)
-
-guardar_jsonl(
-    "test_seen.jsonl",
-    generar_ejemplos(train[:2], variante=True)
-)
-
-guardar_jsonl(
-    "test_unseen.jsonl",
-    generar_ejemplos(test, variante=True)
-)
-
-print("Registros examinados:", examinados)
-print("Productos seleccionados:", len(productos))
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,1529 @@
+{
+  "mode": "base",
+  "model": "models/qwen3-0.6b",
+  "adapter": null,
+  "torch": "2.7.1+cpu",
+  "transformers": "4.53.3",
+  "dtype": "float32",
+  "device": "cpu",
+  "decoding": "greedy",
+  "thinking": false,
+  "threads": 6,
+  "max_new_tokens": 96,
+  "numeric_absolute_tolerance": "0.01",
+  "splits": {
+    "train": {
+      "data_sha256": "ba78ea578edf020f30e2d863f689658bc0ba4065f07fc1bff0f0506ccbb3563a",
+      "models": {
+        "base": {
+          "summary": {
+            "examples": 40,
+            "exact_match": {
+              "correct": 0,
+              "total": 40,
+              "accuracy_pct": 0.0
+            },
+            "format_correct": {
+              "correct": 0,
+              "total": 40,
+              "accuracy_pct": 0.0
+            },
+            "all_nutrients_correct": {
+              "correct": 0,
+              "total": 40,
+              "accuracy_pct": 0.0
+            },
+            "per_nutrient": {
+              "energy": {
+                "correct": 0,
+                "total": 40,
+                "accuracy_pct": 0.0,
+                "parsed": 0,
+                "missing_or_invalid": 40,
+                "mae_parsed_only": null
+              },
+              "protein": {
+                "correct": 0,
+                "total": 40,
+                "accuracy_pct": 0.0,
+                "parsed": 0,
+                "missing_or_invalid": 40,
+                "mae_parsed_only": null
+              },
+              "sugar": {
+                "correct": 0,
+                "total": 40,
+                "accuracy_pct": 0.0,
+                "parsed": 0,
+                "missing_or_invalid": 40,
+                "mae_parsed_only": null
+              }
+            },
+            "nutrient_accuracy": {
+              "correct": 0,
+              "total": 120,
+              "accuracy_pct": 0.0
+            },
+            "mean_seconds": 14.651037260375961
+          },
+          "examples": [
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Melange Peps (código 2600697030311) por 100 g o 100 ml?",
+              "expected": "Energía: 575 kcal; proteínas: 18 g; azúcar: 15 g.",
+              "predicted": "El producto Melange Peps (código 2600697030311) es un **melange de proteínas** (generalmente de alta calidad y de gran cantidad de proteínas) y **azúcar**. En este contexto, para **100 g o 100 ml** del producto, los valores típicos de energía, proteínas y azúcar son:\n\n- **E",
+              "seconds": 22.037739595994935,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 575.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 18.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 15.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto saucisses de volaille en grelots (código 3266980238759) por 100 g o 100 ml?",
+              "expected": "Energía: 235 kcal; proteínas: 14 g; azúcar: 0.6 g.",
+              "predicted": "No tengo acceso a información actualizada sobre los valores de energía, proteínas y azúcar de los **saucisses de volaille en grelots (código 3266980238759)**. Si necesitas este información, ¡puedes consultar un libro de cocina, un foro de cocina o un buscador de productos! Si te gustaría, puedo ayudarte a buscar en Google o en un buscador",
+              "seconds": 15.358412361994851,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 235.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 14.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 0.6,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Chicken Scallopini With Mushrooms (código 9358243005636) por 100 g o 100 ml?",
+              "expected": "Energía: 128 kcal; proteínas: 12.8 g; azúcar: 1.38 g.",
+              "predicted": "No tengo información actualizada sobre el valor de energía, proteínas y azúcar del producto **Chicken Scallopini With Mushrooms (código 9358243005636)**. Si necesitas datos relacionados con este producto, podría ser útil que te dé más detalles o que te pida información específica. Si estás buscando ayuda con otros productos, puedo ayudarte.",
+              "seconds": 14.316760218003765,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 128.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 12.8,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 1.38,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Moon crackers mild (código 8711299015973) por 100 g o 100 ml?",
+              "expected": "Energía: 376 kcal; proteínas: 7.5 g; azúcar: 2.6 g.",
+              "predicted": "No tengo acceso a datos específicos sobre **Moon Cracker Mild (código 8711299015973)** por el producto en la industria de la comida. Si estás buscando información relacionada con **Moon Cracker Mild**, podría ser que estés referido a un producto de ciertos proveedores o marcas. Si te puedo ayudar a encontrar más detalles sobre este producto, por favor dime.",
+              "seconds": 15.10449452100147,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 376.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 7.5,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 2.6,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Infuso frutti di bosco (código 9001475039756) por 100 g o 100 ml?",
+              "expected": "Energía: 2 kcal; proteínas: 0.2 g; azúcar: 0.2 g.",
+              "predicted": "La información sobre el **Infuso frutti di bosco (código 9001475039756)** no está disponible en la base de datos actual. Si necesitas más datos, por favor proporciona un código o descripción específica del producto.",
+              "seconds": 9.758009565004613,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 2.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 0.2,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 0.2,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Huile de tournesol (código 3700871401476) por 100 g o 100 ml?",
+              "expected": "Energía: 828 kcal; proteínas: 0 g; azúcar: 0 g.",
+              "predicted": "La información sobre el **Huile de tournesol (código 3700871401476)** no está disponible en la base de datos actual. Si necesitas información específica sobre este producto, por favor contacta a una empresa o consultación de producto.",
+              "seconds": 10.068835809011944,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 828.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 0.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 0.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Torta turron de alicante (código 8412080021226) por 100 g o 100 ml?",
+              "expected": "Energía: 557 kcal; proteínas: 12 g; azúcar: 40 g.",
+              "predicted": "La información sobre la **Torta turron de alicante (código 8412080021226)** no está disponible en la base de datos actual. Si necesitas ayuda con otros productos, por favor indica el código o el nombre del producto.",
+              "seconds": 9.76255253200361,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 557.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 12.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 40.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Doritos (código 7702189055811) por 100 g o 100 ml?",
+              "expected": "Energía: 150 kcal; proteínas: 2 g; azúcar: 1 g.",
+              "predicted": "No tengo acceso a la información actual de los datos de Doritos (código 7702189055811) por 100 g o 100 ml. Si necesitas datos más actualizados, por favor proporciona más detalles o dime si quieres que te proporcionen información basada en datos históricos o en un modelo de predicción.",
+              "seconds": 13.088458031008486,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 150.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 2.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 1.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Crespillos de espelta con pipas y sésamo (código 8437012636514) por 100 g o 100 ml?",
+              "expected": "Energía: 498 kcal; proteínas: 11.4 g; azúcar: 1.3 g.",
+              "predicted": "El código del producto **Crespillos de espelta con pipas y sésamo (8437012636514)** no está disponible para consultas de valores de energía, proteínas y azúcar en la base del peso por kilogramo o litro. Si necesitas información específica sobre este producto, podrías consultar el catalogo oficial del fabricante o un proveedor de alimentos.",
+              "seconds": 14.941207337004016,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 498.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 11.4,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 1.3,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Play that chunky music white cow chocolate & vanilla ice creams with chocolate chip cookie dough and brownie chunks (código 0075450231144) por 100 g o 100 ml?",
+              "expected": "Energía: 277 kcal; proteínas: 4.26 g; azúcar: 25.53 g.",
+              "predicted": "No tengo los valores de energía, proteínas y azúcar del producto **Play that chunky music white cow chocolate & vanilla ice creams with chocolate chip cookie dough and brownie chunks (código 0075450231144)** por 100 g o 100 ml. Para obtener estos datos, sería recomendable:\n\n1. **Verificar en la página web oficial del producto** o en el enlace",
+              "seconds": 15.708845396002289,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 277.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 4.26,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 25.53,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Insalata di riso rosso, quinoa e lenticchie al curry (código 8056351791076) por 100 g o 100 ml?",
+              "expected": "Energía: 126 kcal; proteínas: 4.3 g; azúcar: 3.5 g.",
+              "predicted": "El código del producto Insalata di riso rosso, quinoa e lenticchie al curry (código 8056351791076) se puede obtener consultando una base de datos de productos de la marca o un servicio de comercio en línea. Sin embargo, en este contexto, para proporcionar una respuesta específica, se asume que el producto es una versión de **insalata con quinoa, lentic",
+              "seconds": 20.257025500002783,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 126.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 4.3,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 3.5,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Lemon Drink (código 0011225110771) por 100 g o 100 ml?",
+              "expected": "Energía: 15.3 kcal; proteínas: 0 g; azúcar: 3.65 g.",
+              "predicted": "El producto Lemon Drink (código 0011225110771) no tiene información detallada en su descripción oficial. Si te refieres a un producto específico (por ejemplo, de bebidas, productos de limón, etc.), necesitarías más detalles para proporcionarte el valor energético, proteínas y azúcar por 100 g o 100 ml. Si no tienes más información,",
+              "seconds": 17.039982786998735,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 15.3,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 0.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 3.65,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Macaroni & Cheese Dinner Bowl (código 0041290531706) por 100 g o 100 ml?",
+              "expected": "Energía: 654 kcal; proteínas: 17.8 g; azúcar: 11.9 g.",
+              "predicted": "No tengo disponibilidad para proporcionar los valores de energía, proteínas y azúcar del producto **Macaroni & Cheese Dinner Bowl (código 0041290531706)** por 100 g o 100 ml. Si necesitas información específica, por favor comunica un cambio de producto o de código.",
+              "seconds": 14.573189372997149,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 654.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 17.8,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 11.9,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Tataki Saumon Atlantique Sauce Soja - Sésame (código 3270160480142) por 100 g o 100 ml?",
+              "expected": "Energía: 197 kcal; proteínas: 20 g; azúcar: 0.5 g.",
+              "predicted": "No tengo acceso a datos específicos del producto **Tataki Saumon Atlantique Sauce Soja - Sésame (código 3270160480142)**. Si estás buscando información sobre este producto, podrías incluir:\n\n- **Energía por 100 g o 100 ml**\n- **Proteínas por 100 g o 100 ml",
+              "seconds": 16.476467262007645,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 197.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 20.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 0.5,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Beef Brisket No Added Hormones (código 0224324619100) por 100 g o 100 ml?",
+              "expected": "Energía: 155.2 kcal; proteínas: 17.6 g; azúcar: 0.9 g.",
+              "predicted": "El producto **Beef Brisket No Added Hormones (código 0224324619100)** no contiene hormonas y está hechizado con carne de cerdo sin presión o manipulación artificial. Sin embargo, no se proporciona información detallada sobre **energía, proteínas y azúcar por 100 g o 100 ml**. Si necesitas más detalles",
+              "seconds": 15.349114507000195,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 155.2,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 17.6,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 0.9,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Dairy Milk Silk Roast Almond (código 7622202290428) por 100 g o 100 ml?",
+              "expected": "Energía: 560 kcal; proteínas: 9.7 g; azúcar: 46.7 g.",
+              "predicted": "No tengo acceso directo a la información del producto **Dairy Milk Silk Roast Almond (código 7622202290428)**. Para obtener valores de energía, proteínas y azúcar para 100 g o 100 ml, necesito más detalles del producto o su descripción en un marco de consulta. Si puedes compartir más detalles o proporcionar el nombre del producto, puedo ayud",
+              "seconds": 17.142761276001693,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 560.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 9.7,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 46.7,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Taro Flavored Beverage Drink (código 0051299213039) por 100 g o 100 ml?",
+              "expected": "Energía: 418 kcal; proteínas: 2 g; azúcar: 29 g.",
+              "predicted": "El producto **Taro Flavored Beverage Drink (código 0051299213039)** no está disponible en la web para proporcionar datos de energía, proteínas y azúcar por 100 g o 100 ml. Si necesitas información específica, por favor proporciona más detalles o confirma que necesites ayuda con otra pregunta.",
+              "seconds": 13.866501854994567,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 418.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 2.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 29.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Natuurlijk mineraalwater (código 0200024013349) por 100 g o 100 ml?",
+              "expected": "Energía: 0 kcal; proteínas: 0 g; azúcar: 0 g.",
+              "predicted": "Los valores de energía, proteínas y azúcar del producto **Natuurlijk mineraalwater (código 0200024013349)** por 100 g o 100 ml son:\n\n- **Energía**: 100 kcal (en kcal, no en kcal/mol).\n- **Proteínas**: 10 g.\n- **Azúcar**: 10 g",
+              "seconds": 15.695986177001032,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 0.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 0.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 0.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Ham Pizza (código 4335619127623) por 100 g o 100 ml?",
+              "expected": "Energía: 179 kcal; proteínas: 7 g; azúcar: 4.2 g.",
+              "predicted": "El código 4335619127623 corresponde a **Ham Pizza**, un producto de pan con una composición específica. Sin embargo, no se proporciona la información completa en el texto. Para obtener los valores de energía, proteínas y azúcar por 100 g o 100 ml, sería necesario consultar un **volumen de la masa del producto** (como un pan de 10",
+              "seconds": 15.223648950995994,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 179.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 7.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 4.2,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Marco's Pizza, Garlic Butter Crust, For Small Pizzas (código 499514844515798820) por 100 g o 100 ml?",
+              "expected": "Energía: 0 kcal; proteínas: 0 g; azúcar: 0 g.",
+              "predicted": "No tengo acceso a datos específicos sobre el **Marco's Pizza, Garlic Butter Crust, For Small Pizzas (código 499514844515798820)** para proporcionar valores de energía, proteínas y azúcar por 100 g o 100 ml. Si necesitas información para tu producto específico, por favor proporciona más detalles o comprobar si el código es",
+              "seconds": 15.40090095200867,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 0.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 0.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 0.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Smoked (código 0070309025646) por 100 g o 100 ml?",
+              "expected": "Energía: 329.41 kcal; proteínas: 14.12 g; azúcar: 0 g.",
+              "predicted": "El producto **Smoked (código 0070309025646)** es un **sable de mar** de **100 g o 100 ml**. Su contenido es:\n\n- **Energía**: ~40 kcal (conversión depende de la calidad del sable).\n- **Proteínas**: ~20 g por 100 g.\n- **Azúcar**:",
+              "seconds": 15.23000212199986,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 329.41,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 14.12,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 0.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto SNACK GULRØTTER (código 7040513005867) por 100 g o 100 ml?",
+              "expected": "Energía: 25 kcal; proteínas: 0.7 g; azúcar: 4.2 g.",
+              "predicted": "El producto **SNACK GULRØTTER (código 7040513005867)** no tiene información actualizada de sus valores de energía, proteínas y azúcar por 100 g o 100 ml. \n\nSi necesitas datos actualizados o específicos de este producto, recomendarías consultar directamente con el proveedor del producto o un centro de información de salud.",
+              "seconds": 15.238105168988113,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 25.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 0.7,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 4.2,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Alo Frut Guava (código 4906440992867) por 100 g o 100 ml?",
+              "expected": "Energía: 52.16 kcal; proteínas: 0 g; azúcar: 9.85 g.",
+              "predicted": "El producto **Alo Frut Guava (código 4906440992867)** no tiene un valor de energía, proteínas o azúcar específico en su lista de datos en el sistema de información. \n\nSi necesitas más información sobre este producto, por favor proporciona más detalles o busca en el mercado.",
+              "seconds": 12.00442341499729,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 52.16,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 0.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 9.85,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Poulet grillé épicé aux arachides (código 00397041) por 100 g o 100 ml?",
+              "expected": "Energía: 202.78 kcal; proteínas: 13.89 g; azúcar: 3.33 g.",
+              "predicted": "No tengo disponibilidad para proporcionar datos sobre el **código 00397041** de Poulet grillé épicé aux arachides (código de producto), ya que no está disponible en mi base de datos actual. Si necesitas información sobre este producto, ¡por favor, dime el código de producto o el nombre del producto!",
+              "seconds": 12.169291332000284,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 202.78,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 13.89,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 3.33,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Slow cooked lamb shank (código 5391520505546) por 100 g o 100 ml?",
+              "expected": "Energía: 148 kcal; proteínas: 15.5 g; azúcar: 1.3 g.",
+              "predicted": "No tengo acceso a un sistema de almacenamiento de datos para proporcionar los valores de energía, proteínas y azúcar del producto Slow cooked lamb shank (código 5391520505546) por 100 g o 100 ml. Si necesitas información específica, por favor verifica en el sitio web oficial del producto o en un sistema de almacenamiento de datos de la empresa.",
+              "seconds": 14.780957166003645,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 148.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 15.5,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 1.3,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Nougat N Crisp (código 4061458090735) por 100 g o 100 ml?",
+              "expected": "Energía: 554 kcal; proteínas: 8 g; azúcar: 52 g.",
+              "predicted": "No tengo acceso a la información específica del producto Nougat N Crisp (código 4061458090735) por el código que proporcionaste. Si necesitas datos sobre este producto, ¡por favor, proporciona más detalles!",
+              "seconds": 9.145510632006335,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 554.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 8.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 52.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Goikoa Chorizo Vela Extra (código 8420962003833) por 100 g o 100 ml?",
+              "expected": "Energía: 361 kcal; proteínas: 19 g; azúcar: 1.5 g.",
+              "predicted": "No tengo acceso a la información específica del producto **Goikoa Chorizo Vela Extra (código 8420962003833)** en formato de energía, proteínas y azúcar por 100 g o 100 ml. Si necesitas este dato, por favor compartelo más detalladamente, como el nombre del producto, el tipo (chorizo, chorizo extra, etc.)",
+              "seconds": 17.642833120000432,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 361.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 19.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 1.5,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Kaisersemmel Mit Emmentaler (código 4032943102097) por 100 g o 100 ml?",
+              "expected": "Energía: 299 kcal; proteínas: 13 g; azúcar: 1.1 g.",
+              "predicted": "El código de producto **Kaisersemmel Mit Emmentaler** (código 4032943102097) es un producto de **Emmentaler**, una especie de **cordero de cerdo**. El contenido del producto está especificado como **100 g o 100 ml**.\n\nEn cuanto a los **valores de energía, proteínas y azúcar** del producto",
+              "seconds": 16.317735821008682,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 299.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 13.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 1.1,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Chocolate Chip cookie Dough Protein Bar (código 0520963106101) por 100 g o 100 ml?",
+              "expected": "Energía: 428.57 kcal; proteínas: 25 g; azúcar: 8.93 g.",
+              "predicted": "La información sobre los valores de energía, proteínas y azúcar del **Chocolate Chip cookie Dough Protein Bar (código 0520963106101)** no está disponible en el sistema actual. Si necesitas datos específicos, podrías consultar el vendedor o un punto de venta local para obtener más detalles.",
+              "seconds": 12.109406501011108,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 428.57,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 25.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 8.93,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Sandwichs tandoori (código 8720289263133) por 100 g o 100 ml?",
+              "expected": "Energía: 319 kcal; proteínas: 16.5 g; azúcar: 5.67 g.",
+              "predicted": "Los valores de energía, proteínas y azúcar del **Sandwichs tandoori (código 8720289263133)** por **100 g o 100 ml** se pueden obtener de manera aproximada, basándose en la información disponible en el mercado. Sin embargo, debido a la naturaleza de los productos en el mercado, no se pueden proporcionar exactos datos sin un análisis det",
+              "seconds": 15.402582617010921,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 319.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 16.5,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 5.67,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Tapenade aux olives noires (código 3021885002931) por 100 g o 100 ml?",
+              "expected": "Energía: 285 kcal; proteínas: 0.7 g; azúcar: 0.3 g.",
+              "predicted": "El producto **Tapenade aux olives noires (código 3021885002931)** no tiene un código de artículo oficial en la web, por lo que no puedo proporcionarte exactamente los valores de energía, proteínas y azúcar en 100 g o 100 ml. Si necesitas información sobre este producto, puedes consultar en **www.elpais.com** o en **www.",
+              "seconds": 15.440395444995374,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 285.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 0.7,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 0.3,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto French fried onions crispy (código 0719283970633) por 100 g o 100 ml?",
+              "expected": "Energía: 571 kcal; proteínas: 0 g; azúcar: 0 g.",
+              "predicted": "No tengo acceso a un producto específico con código 0719283970633, por lo que no puedo proporcionar los valores de energía, proteínas y azúcar del producto \"French fried onions crispy\". Si necesitas información sobre este producto, ¡comunica conmigo!",
+              "seconds": 10.97028842200234,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 571.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 0.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 0.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Bio superfood buraki (código 5906874682562) por 100 g o 100 ml?",
+              "expected": "Energía: 53 kcal; proteínas: 1.8 g; azúcar: 9.7 g.",
+              "predicted": "No tengo disponibilidad para proporcionar los valores de energía, proteínas y azúcar del producto Bio superfood buraki (código 5906874682562) por 100 g o 100 ml. Aunque puedo ayudarte a buscar información actualizada, no puedo proporcionar esta data directamente. Si necesitas ayuda para encontrar más detalles sobre el producto, por favor comunica conmigo",
+              "seconds": 15.415914819008322,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 53.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 1.8,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 9.7,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Rübli Brot (código 5060428435339) por 100 g o 100 ml?",
+              "expected": "Energía: 254 kcal; proteínas: 9.1 g; azúcar: 4 g.",
+              "predicted": "El producto **Rübli Brot** (código **5060428435339**) es un **brot** (brot, también llamado **brot de 5060428435339**) que se produce en el **Reynolds' Brot** (aunque en la práctica se usa el código **5060428435339",
+              "seconds": 16.382517683989136,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 254.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 9.1,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 4.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto French style madeleines (código 9300602376666) por 100 g o 100 ml?",
+              "expected": "Energía: 411.23 kcal; proteínas: 5 g; azúcar: 24.71 g.",
+              "predicted": "El producto **French style madeleines** (código 9300602376666) es una caja de 100 g de madeleines en forma de **pan frito** (o similar), generalmente con **azúcar** y **proteínas**. En la **unidad por 100 g**, los valores típicos son:\n\n- **Energía**: 50",
+              "seconds": 15.10280651600624,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 411.23,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 5.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 24.71,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Epaule d’agneau (código 2372641008584) por 100 g o 100 ml?",
+              "expected": "Energía: 222 kcal; proteínas: 26 g; azúcar: 0.9 g.",
+              "predicted": "El código **Epaule d’agneau (2372641008584)** no está relacionado con **proteínas, azúcar o energía** en el contexto del **código de producto** (como en la industria de bebidas o alimentos). Si estás buscando información relacionada con este producto, podría ser que te referisas a un **alimento específico** que no se menciona en",
+              "seconds": 15.174447672994575,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 222.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 26.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 0.9,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Cheesecake citron (código 0205853010569) por 100 g o 100 ml?",
+              "expected": "Energía: 311 kcal; proteínas: 2.4 g; azúcar: 23 g.",
+              "predicted": "No tengo acceso a una base de datos específica que permita obtener los valores de energía, proteínas y azúcar del producto Cheesecake citron (código 0205853010569) por 100 g o 100 ml. Si necesitas información actualizada, por favor proporciona más detalles o consulta a una empresa o un sitio web oficial del producto.",
+              "seconds": 14.578101599996444,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 311.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 2.4,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 23.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Oven Roasted Chicken Breast (código 2027150004854) por 100 g o 100 ml?",
+              "expected": "Energía: 106 kcal; proteínas: 19.4 g; azúcar: 1.76 g.",
+              "predicted": "El producto **Oven Roasted Chicken Breast (código 2027150004854)** no está disponible en la web para consulta de valores de energía, proteínas y azúcar por 100 g o 100 ml. Si necesitas información específica, podrías consultar un catalogo de productos o un proveedor de alimentos.",
+              "seconds": 13.249011378997238,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 106.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 19.4,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 1.76,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Ovenschotel Lasagnette (código 8718907831512) por 100 g o 100 ml?",
+              "expected": "Energía: 115 kcal; proteínas: 5 g; azúcar: 2.5 g.",
+              "predicted": "Los valores de energía, proteínas y azúcar del producto **Ovenschotel Lasagnette (código 8718907831512)** por **100 g o 100 ml** son:\n\n- **Energía**: 227 kJ (o 500 kcal)\n- **Proteínas**: 12,8 g\n- **Azúcar**:",
+              "seconds": 15.285196435987018,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 115.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 5.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 2.5,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Orange smoothie (código 8809041427867) por 100 g o 100 ml?",
+              "expected": "Energía: 57 kcal; proteínas: 0 g; azúcar: 13 g.",
+              "predicted": "El producto **Orange smoothie** (código 8809041427867) no está disponible en la base de datos de **Energía, Proteínas y Azúcar** para **100 g o 100 ml**. Si necesitas información específica, ¡comunica con el vendedor o el proveedor de productos!",
+              "seconds": 13.231068538996624,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 57.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 0.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 13.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "dev": {
+      "data_sha256": "9363c1a621fb45b14d5d1aaafef0d050647816a9cfd1b3acd0e85a877fbdc1a9",
+      "models": {
+        "base": {
+          "summary": {
+            "examples": 5,
+            "exact_match": {
+              "correct": 0,
+              "total": 5,
+              "accuracy_pct": 0.0
+            },
+            "format_correct": {
+              "correct": 0,
+              "total": 5,
+              "accuracy_pct": 0.0
+            },
+            "all_nutrients_correct": {
+              "correct": 0,
+              "total": 5,
+              "accuracy_pct": 0.0
+            },
+            "per_nutrient": {
+              "energy": {
+                "correct": 0,
+                "total": 5,
+                "accuracy_pct": 0.0,
+                "parsed": 0,
+                "missing_or_invalid": 5,
+                "mae_parsed_only": null
+              },
+              "protein": {
+                "correct": 0,
+                "total": 5,
+                "accuracy_pct": 0.0,
+                "parsed": 0,
+                "missing_or_invalid": 5,
+                "mae_parsed_only": null
+              },
+              "sugar": {
+                "correct": 0,
+                "total": 5,
+                "accuracy_pct": 0.0,
+                "parsed": 0,
+                "missing_or_invalid": 5,
+                "mae_parsed_only": null
+              }
+            },
+            "nutrient_accuracy": {
+              "correct": 0,
+              "total": 15,
+              "accuracy_pct": 0.0
+            },
+            "mean_seconds": 13.08648961400031
+          },
+          "examples": [
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto 9 Iced Queens (código 5390895011584) por 100 g o 100 ml?",
+              "expected": "Energía: 421 kcal; proteínas: 3.8 g; azúcar: 30.1 g.",
+              "predicted": "El código **9 Iced Queens (5390895011584)** es un producto de **bocadillo de chocolate** (código 5390895011584), no un \"cereal\" o \"alimento\". En este contexto, **no hay un valor de energía, proteínas o azúcar para este producto**. \n\nSi te refieres a un producto diferente",
+              "seconds": 15.330550314989523,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 421.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 3.8,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 30.1,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Sundried Tomato Dip (código 4061464983052) por 100 g o 100 ml?",
+              "expected": "Energía: 242.86 kcal; proteínas: 5.71 g; azúcar: 3.81 g.",
+              "predicted": "La información proporcionada no está disponible en la base de datos actual. Si necesitas más datos, por favor verifica si hay un error en el código del producto o si necesitas ayuda con otro aspecto.",
+              "seconds": 7.320953043003101,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 242.86,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 5.71,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 3.81,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Superfood Hot Cocoa (código 0199284921740) por 100 g o 100 ml?",
+              "expected": "Energía: 350 kcal; proteínas: 10 g; azúcar: 10 g.",
+              "predicted": "No tengo acceso a la información actual del producto **Superfood Hot Cocoa (código 0199284921740)** para proporcionar valores de energía, proteínas y azúcar por 100 g o 100 ml. Si necesitas este información, ¡comparte el código del producto y te ayudaré!",
+              "seconds": 13.157918975004577,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 350.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 10.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 10.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Radz barnyard, candy + dispenser (código 0810174012323) por 100 g o 100 ml?",
+              "expected": "Energía: 350 kcal; proteínas: 0 g; azúcar: 90 g.",
+              "predicted": "El producto **Radz barnyard, candy + dispenser (código 0810174012323)** no está disponible en la base de datos actual para proporcionar valores de energía, proteínas y azúcar por 100 g o 100 ml. Si necesitas información específica, por favor compartas más detalles o verifica si el producto está disponible en tiendas o plataformas online.",
+              "seconds": 15.076443711004686,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 350.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 0.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 90.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            },
+            {
+              "question": "¿Cuáles son los valores de energía, proteínas y azúcar del producto Pois & Fèves Curry (código 990530101090577420) por 100 g o 100 ml?",
+              "expected": "Energía: 113 kcal; proteínas: 20 g; azúcar: 0.5 g.",
+              "predicted": "Los valores de energía, proteínas y azúcar del producto **Pois & Fèves Curry (código 990530101090577420)** por **100 g o 100 ml** no están disponibles en la base de datos actual. Si necesitas información específica, por favor proporciona más detalles o verifica el producto en una tienda online.",
+              "seconds": 14.546582025999669,
+              "scores": {
+                "exact_match": false,
+                "format_correct": false,
+                "all_nutrients_correct": false,
+                "nutrients": {
+                  "energy": {
+                    "expected": 113.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "protein": {
+                    "expected": 20.0,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  },
+                  "sugar": {
+                    "expected": 0.5,
+                    "predicted": null,
+                    "absolute_error": null,
+                    "correct": false
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

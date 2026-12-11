@@ -1,0 +1,294 @@
+
+=== TRAIN (40) ===
+`generation_config` default values have been modified to match model-specific defaults: {'do_sample': True, 'temperature': 0.6, 'top_k': 20, 'top_p': 0.95, 'bos_token_id': 151643}. If this is not desired, please set these values explicitly.
+base 1/40 | 22.04s | all_correct=False
+  Expected: Energía: 575 kcal; proteínas: 18 g; azúcar: 15 g.
+  Predicted: El producto Melange Peps (código 2600697030311) es un **melange de proteínas** (generalmente de alta calidad y de gran cantidad de proteínas) y **azúcar**. En este contexto, para **100 g o 100 ml** del producto, los valores típicos de energía, proteínas y azúcar son:
+
+- **E
+base 2/40 | 15.36s | all_correct=False
+  Expected: Energía: 235 kcal; proteínas: 14 g; azúcar: 0.6 g.
+  Predicted: No tengo acceso a información actualizada sobre los valores de energía, proteínas y azúcar de los **saucisses de volaille en grelots (código 3266980238759)**. Si necesitas este información, ¡puedes consultar un libro de cocina, un foro de cocina o un buscador de productos! Si te gustaría, puedo ayudarte a buscar en Google o en un buscador
+base 3/40 | 14.32s | all_correct=False
+  Expected: Energía: 128 kcal; proteínas: 12.8 g; azúcar: 1.38 g.
+  Predicted: No tengo información actualizada sobre el valor de energía, proteínas y azúcar del producto **Chicken Scallopini With Mushrooms (código 9358243005636)**. Si necesitas datos relacionados con este producto, podría ser útil que te dé más detalles o que te pida información específica. Si estás buscando ayuda con otros productos, puedo ayudarte.
+base 4/40 | 15.10s | all_correct=False
+  Expected: Energía: 376 kcal; proteínas: 7.5 g; azúcar: 2.6 g.
+  Predicted: No tengo acceso a datos específicos sobre **Moon Cracker Mild (código 8711299015973)** por el producto en la industria de la comida. Si estás buscando información relacionada con **Moon Cracker Mild**, podría ser que estés referido a un producto de ciertos proveedores o marcas. Si te puedo ayudar a encontrar más detalles sobre este producto, por favor dime.
+base 5/40 | 9.76s | all_correct=False
+  Expected: Energía: 2 kcal; proteínas: 0.2 g; azúcar: 0.2 g.
+  Predicted: La información sobre el **Infuso frutti di bosco (código 9001475039756)** no está disponible en la base de datos actual. Si necesitas más datos, por favor proporciona un código o descripción específica del producto.
+base 6/40 | 10.07s | all_correct=False
+  Expected: Energía: 828 kcal; proteínas: 0 g; azúcar: 0 g.
+  Predicted: La información sobre el **Huile de tournesol (código 3700871401476)** no está disponible en la base de datos actual. Si necesitas información específica sobre este producto, por favor contacta a una empresa o consultación de producto.
+base 7/40 | 9.76s | all_correct=False
+  Expected: Energía: 557 kcal; proteínas: 12 g; azúcar: 40 g.
+  Predicted: La información sobre la **Torta turron de alicante (código 8412080021226)** no está disponible en la base de datos actual. Si necesitas ayuda con otros productos, por favor indica el código o el nombre del producto.
+base 8/40 | 13.09s | all_correct=False
+  Expected: Energía: 150 kcal; proteínas: 2 g; azúcar: 1 g.
+  Predicted: No tengo acceso a la información actual de los datos de Doritos (código 7702189055811) por 100 g o 100 ml. Si necesitas datos más actualizados, por favor proporciona más detalles o dime si quieres que te proporcionen información basada en datos históricos o en un modelo de predicción.
+base 9/40 | 14.94s | all_correct=False
+  Expected: Energía: 498 kcal; proteínas: 11.4 g; azúcar: 1.3 g.
+  Predicted: El código del producto **Crespillos de espelta con pipas y sésamo (8437012636514)** no está disponible para consultas de valores de energía, proteínas y azúcar en la base del peso por kilogramo o litro. Si necesitas información específica sobre este producto, podrías consultar el catalogo oficial del fabricante o un proveedor de alimentos.
+base 10/40 | 15.71s | all_correct=False
+  Expected: Energía: 277 kcal; proteínas: 4.26 g; azúcar: 25.53 g.
+  Predicted: No tengo los valores de energía, proteínas y azúcar del producto **Play that chunky music white cow chocolate & vanilla ice creams with chocolate chip cookie dough and brownie chunks (código 0075450231144)** por 100 g o 100 ml. Para obtener estos datos, sería recomendable:
+
+1. **Verificar en la página web oficial del producto** o en el enlace
+base 11/40 | 20.26s | all_correct=False
+  Expected: Energía: 126 kcal; proteínas: 4.3 g; azúcar: 3.5 g.
+  Predicted: El código del producto Insalata di riso rosso, quinoa e lenticchie al curry (código 8056351791076) se puede obtener consultando una base de datos de productos de la marca o un servicio de comercio en línea. Sin embargo, en este contexto, para proporcionar una respuesta específica, se asume que el producto es una versión de **insalata con quinoa, lentic
+base 12/40 | 17.04s | all_correct=False
+  Expected: Energía: 15.3 kcal; proteínas: 0 g; azúcar: 3.65 g.
+  Predicted: El producto Lemon Drink (código 0011225110771) no tiene información detallada en su descripción oficial. Si te refieres a un producto específico (por ejemplo, de bebidas, productos de limón, etc.), necesitarías más detalles para proporcionarte el valor energético, proteínas y azúcar por 100 g o 100 ml. Si no tienes más información,
+base 13/40 | 14.57s | all_correct=False
+  Expected: Energía: 654 kcal; proteínas: 17.8 g; azúcar: 11.9 g.
+  Predicted: No tengo disponibilidad para proporcionar los valores de energía, proteínas y azúcar del producto **Macaroni & Cheese Dinner Bowl (código 0041290531706)** por 100 g o 100 ml. Si necesitas información específica, por favor comunica un cambio de producto o de código.
+base 14/40 | 16.48s | all_correct=False
+  Expected: Energía: 197 kcal; proteínas: 20 g; azúcar: 0.5 g.
+  Predicted: No tengo acceso a datos específicos del producto **Tataki Saumon Atlantique Sauce Soja - Sésame (código 3270160480142)**. Si estás buscando información sobre este producto, podrías incluir:
+
+- **Energía por 100 g o 100 ml**
+- **Proteínas por 100 g o 100 ml
+base 15/40 | 15.35s | all_correct=False
+  Expected: Energía: 155.2 kcal; proteínas: 17.6 g; azúcar: 0.9 g.
+  Predicted: El producto **Beef Brisket No Added Hormones (código 0224324619100)** no contiene hormonas y está hechizado con carne de cerdo sin presión o manipulación artificial. Sin embargo, no se proporciona información detallada sobre **energía, proteínas y azúcar por 100 g o 100 ml**. Si necesitas más detalles
+base 16/40 | 17.14s | all_correct=False
+  Expected: Energía: 560 kcal; proteínas: 9.7 g; azúcar: 46.7 g.
+  Predicted: No tengo acceso directo a la información del producto **Dairy Milk Silk Roast Almond (código 7622202290428)**. Para obtener valores de energía, proteínas y azúcar para 100 g o 100 ml, necesito más detalles del producto o su descripción en un marco de consulta. Si puedes compartir más detalles o proporcionar el nombre del producto, puedo ayud
+base 17/40 | 13.87s | all_correct=False
+  Expected: Energía: 418 kcal; proteínas: 2 g; azúcar: 29 g.
+  Predicted: El producto **Taro Flavored Beverage Drink (código 0051299213039)** no está disponible en la web para proporcionar datos de energía, proteínas y azúcar por 100 g o 100 ml. Si necesitas información específica, por favor proporciona más detalles o confirma que necesites ayuda con otra pregunta.
+base 18/40 | 15.70s | all_correct=False
+  Expected: Energía: 0 kcal; proteínas: 0 g; azúcar: 0 g.
+  Predicted: Los valores de energía, proteínas y azúcar del producto **Natuurlijk mineraalwater (código 0200024013349)** por 100 g o 100 ml son:
+
+- **Energía**: 100 kcal (en kcal, no en kcal/mol).
+- **Proteínas**: 10 g.
+- **Azúcar**: 10 g
+base 19/40 | 15.22s | all_correct=False
+  Expected: Energía: 179 kcal; proteínas: 7 g; azúcar: 4.2 g.
+  Predicted: El código 4335619127623 corresponde a **Ham Pizza**, un producto de pan con una composición específica. Sin embargo, no se proporciona la información completa en el texto. Para obtener los valores de energía, proteínas y azúcar por 100 g o 100 ml, sería necesario consultar un **volumen de la masa del producto** (como un pan de 10
+base 20/40 | 15.40s | all_correct=False
+  Expected: Energía: 0 kcal; proteínas: 0 g; azúcar: 0 g.
+  Predicted: No tengo acceso a datos específicos sobre el **Marco's Pizza, Garlic Butter Crust, For Small Pizzas (código 499514844515798820)** para proporcionar valores de energía, proteínas y azúcar por 100 g o 100 ml. Si necesitas información para tu producto específico, por favor proporciona más detalles o comprobar si el código es
+base 21/40 | 15.23s | all_correct=False
+  Expected: Energía: 329.41 kcal; proteínas: 14.12 g; azúcar: 0 g.
+  Predicted: El producto **Smoked (código 0070309025646)** es un **sable de mar** de **100 g o 100 ml**. Su contenido es:
+
+- **Energía**: ~40 kcal (conversión depende de la calidad del sable).
+- **Proteínas**: ~20 g por 100 g.
+- **Azúcar**:
+base 22/40 | 15.24s | all_correct=False
+  Expected: Energía: 25 kcal; proteínas: 0.7 g; azúcar: 4.2 g.
+  Predicted: El producto **SNACK GULRØTTER (código 7040513005867)** no tiene información actualizada de sus valores de energía, proteínas y azúcar por 100 g o 100 ml. 
+
+Si necesitas datos actualizados o específicos de este producto, recomendarías consultar directamente con el proveedor del producto o un centro de información de salud.
+base 23/40 | 12.00s | all_correct=False
+  Expected: Energía: 52.16 kcal; proteínas: 0 g; azúcar: 9.85 g.
+  Predicted: El producto **Alo Frut Guava (código 4906440992867)** no tiene un valor de energía, proteínas o azúcar específico en su lista de datos en el sistema de información. 
+
+Si necesitas más información sobre este producto, por favor proporciona más detalles o busca en el mercado.
+base 24/40 | 12.17s | all_correct=False
+  Expected: Energía: 202.78 kcal; proteínas: 13.89 g; azúcar: 3.33 g.
+  Predicted: No tengo disponibilidad para proporcionar datos sobre el **código 00397041** de Poulet grillé épicé aux arachides (código de producto), ya que no está disponible en mi base de datos actual. Si necesitas información sobre este producto, ¡por favor, dime el código de producto o el nombre del producto!
+base 25/40 | 14.78s | all_correct=False
+  Expected: Energía: 148 kcal; proteínas: 15.5 g; azúcar: 1.3 g.
+  Predicted: No tengo acceso a un sistema de almacenamiento de datos para proporcionar los valores de energía, proteínas y azúcar del producto Slow cooked lamb shank (código 5391520505546) por 100 g o 100 ml. Si necesitas información específica, por favor verifica en el sitio web oficial del producto o en un sistema de almacenamiento de datos de la empresa.
+base 26/40 | 9.15s | all_correct=False
+  Expected: Energía: 554 kcal; proteínas: 8 g; azúcar: 52 g.
+  Predicted: No tengo acceso a la información específica del producto Nougat N Crisp (código 4061458090735) por el código que proporcionaste. Si necesitas datos sobre este producto, ¡por favor, proporciona más detalles!
+base 27/40 | 17.64s | all_correct=False
+  Expected: Energía: 361 kcal; proteínas: 19 g; azúcar: 1.5 g.
+  Predicted: No tengo acceso a la información específica del producto **Goikoa Chorizo Vela Extra (código 8420962003833)** en formato de energía, proteínas y azúcar por 100 g o 100 ml. Si necesitas este dato, por favor compartelo más detalladamente, como el nombre del producto, el tipo (chorizo, chorizo extra, etc.)
+base 28/40 | 16.32s | all_correct=False
+  Expected: Energía: 299 kcal; proteínas: 13 g; azúcar: 1.1 g.
+  Predicted: El código de producto **Kaisersemmel Mit Emmentaler** (código 4032943102097) es un producto de **Emmentaler**, una especie de **cordero de cerdo**. El contenido del producto está especificado como **100 g o 100 ml**.
+
+En cuanto a los **valores de energía, proteínas y azúcar** del producto
+base 29/40 | 12.11s | all_correct=False
+  Expected: Energía: 428.57 kcal; proteínas: 25 g; azúcar: 8.93 g.
+  Predicted: La información sobre los valores de energía, proteínas y azúcar del **Chocolate Chip cookie Dough Protein Bar (código 0520963106101)** no está disponible en el sistema actual. Si necesitas datos específicos, podrías consultar el vendedor o un punto de venta local para obtener más detalles.
+base 30/40 | 15.40s | all_correct=False
+  Expected: Energía: 319 kcal; proteínas: 16.5 g; azúcar: 5.67 g.
+  Predicted: Los valores de energía, proteínas y azúcar del **Sandwichs tandoori (código 8720289263133)** por **100 g o 100 ml** se pueden obtener de manera aproximada, basándose en la información disponible en el mercado. Sin embargo, debido a la naturaleza de los productos en el mercado, no se pueden proporcionar exactos datos sin un análisis det
+base 31/40 | 15.44s | all_correct=False
+  Expected: Energía: 285 kcal; proteínas: 0.7 g; azúcar: 0.3 g.
+  Predicted: El producto **Tapenade aux olives noires (código 3021885002931)** no tiene un código de artículo oficial en la web, por lo que no puedo proporcionarte exactamente los valores de energía, proteínas y azúcar en 100 g o 100 ml. Si necesitas información sobre este producto, puedes consultar en **www.elpais.com** o en **www.
+base 32/40 | 10.97s | all_correct=False
+  Expected: Energía: 571 kcal; proteínas: 0 g; azúcar: 0 g.
+  Predicted: No tengo acceso a un producto específico con código 0719283970633, por lo que no puedo proporcionar los valores de energía, proteínas y azúcar del producto "French fried onions crispy". Si necesitas información sobre este producto, ¡comunica conmigo!
+base 33/40 | 15.42s | all_correct=False
+  Expected: Energía: 53 kcal; proteínas: 1.8 g; azúcar: 9.7 g.
+  Predicted: No tengo disponibilidad para proporcionar los valores de energía, proteínas y azúcar del producto Bio superfood buraki (código 5906874682562) por 100 g o 100 ml. Aunque puedo ayudarte a buscar información actualizada, no puedo proporcionar esta data directamente. Si necesitas ayuda para encontrar más detalles sobre el producto, por favor comunica conmigo
+base 34/40 | 16.38s | all_correct=False
+  Expected: Energía: 254 kcal; proteínas: 9.1 g; azúcar: 4 g.
+  Predicted: El producto **Rübli Brot** (código **5060428435339**) es un **brot** (brot, también llamado **brot de 5060428435339**) que se produce en el **Reynolds' Brot** (aunque en la práctica se usa el código **5060428435339
+base 35/40 | 15.10s | all_correct=False
+  Expected: Energía: 411.23 kcal; proteínas: 5 g; azúcar: 24.71 g.
+  Predicted: El producto **French style madeleines** (código 9300602376666) es una caja de 100 g de madeleines en forma de **pan frito** (o similar), generalmente con **azúcar** y **proteínas**. En la **unidad por 100 g**, los valores típicos son:
+
+- **Energía**: 50
+base 36/40 | 15.17s | all_correct=False
+  Expected: Energía: 222 kcal; proteínas: 26 g; azúcar: 0.9 g.
+  Predicted: El código **Epaule d’agneau (2372641008584)** no está relacionado con **proteínas, azúcar o energía** en el contexto del **código de producto** (como en la industria de bebidas o alimentos). Si estás buscando información relacionada con este producto, podría ser que te referisas a un **alimento específico** que no se menciona en
+base 37/40 | 14.58s | all_correct=False
+  Expected: Energía: 311 kcal; proteínas: 2.4 g; azúcar: 23 g.
+  Predicted: No tengo acceso a una base de datos específica que permita obtener los valores de energía, proteínas y azúcar del producto Cheesecake citron (código 0205853010569) por 100 g o 100 ml. Si necesitas información actualizada, por favor proporciona más detalles o consulta a una empresa o un sitio web oficial del producto.
+base 38/40 | 13.25s | all_correct=False
+  Expected: Energía: 106 kcal; proteínas: 19.4 g; azúcar: 1.76 g.
+  Predicted: El producto **Oven Roasted Chicken Breast (código 2027150004854)** no está disponible en la web para consulta de valores de energía, proteínas y azúcar por 100 g o 100 ml. Si necesitas información específica, podrías consultar un catalogo de productos o un proveedor de alimentos.
+base 39/40 | 15.29s | all_correct=False
+  Expected: Energía: 115 kcal; proteínas: 5 g; azúcar: 2.5 g.
+  Predicted: Los valores de energía, proteínas y azúcar del producto **Ovenschotel Lasagnette (código 8718907831512)** por **100 g o 100 ml** son:
+
+- **Energía**: 227 kJ (o 500 kcal)
+- **Proteínas**: 12,8 g
+- **Azúcar**:
+base 40/40 | 13.23s | all_correct=False
+  Expected: Energía: 57 kcal; proteínas: 0 g; azúcar: 13 g.
+  Predicted: El producto **Orange smoothie** (código 8809041427867) no está disponible en la base de datos de **Energía, Proteínas y Azúcar** para **100 g o 100 ml**. Si necesitas información específica, ¡comunica con el vendedor o el proveedor de productos!
+{
+  "examples": 40,
+  "exact_match": {
+    "correct": 0,
+    "total": 40,
+    "accuracy_pct": 0.0
+  },
+  "format_correct": {
+    "correct": 0,
+    "total": 40,
+    "accuracy_pct": 0.0
+  },
+  "all_nutrients_correct": {
+    "correct": 0,
+    "total": 40,
+    "accuracy_pct": 0.0
+  },
+  "per_nutrient": {
+    "energy": {
+      "correct": 0,
+      "total": 40,
+      "accuracy_pct": 0.0,
+      "parsed": 0,
+      "missing_or_invalid": 40,
+      "mae_parsed_only": null
+    },
+    "protein": {
+      "correct": 0,
+      "total": 40,
+      "accuracy_pct": 0.0,
+      "parsed": 0,
+      "missing_or_invalid": 40,
+      "mae_parsed_only": null
+    },
+    "sugar": {
+      "correct": 0,
+      "total": 40,
+      "accuracy_pct": 0.0,
+      "parsed": 0,
+      "missing_or_invalid": 40,
+      "mae_parsed_only": null
+    }
+  },
+  "nutrient_accuracy": {
+    "correct": 0,
+    "total": 120,
+    "accuracy_pct": 0.0
+  },
+  "mean_seconds": 14.651037260375961
+}
+
+=== DEV (5) ===
+base 1/5 | 15.33s | all_correct=False
+  Expected: Energía: 421 kcal; proteínas: 3.8 g; azúcar: 30.1 g.
+  Predicted: El código **9 Iced Queens (5390895011584)** es un producto de **bocadillo de chocolate** (código 5390895011584), no un "cereal" o "alimento". En este contexto, **no hay un valor de energía, proteínas o azúcar para este producto**. 
+
+Si te refieres a un producto diferente
+base 2/5 | 7.32s | all_correct=False
+  Expected: Energía: 242.86 kcal; proteínas: 5.71 g; azúcar: 3.81 g.
+  Predicted: La información proporcionada no está disponible en la base de datos actual. Si necesitas más datos, por favor verifica si hay un error en el código del producto o si necesitas ayuda con otro aspecto.
+base 3/5 | 13.16s | all_correct=False
+  Expected: Energía: 350 kcal; proteínas: 10 g; azúcar: 10 g.
+  Predicted: No tengo acceso a la información actual del producto **Superfood Hot Cocoa (código 0199284921740)** para proporcionar valores de energía, proteínas y azúcar por 100 g o 100 ml. Si necesitas este información, ¡comparte el código del producto y te ayudaré!
+base 4/5 | 15.08s | all_correct=False
+  Expected: Energía: 350 kcal; proteínas: 0 g; azúcar: 90 g.
+  Predicted: El producto **Radz barnyard, candy + dispenser (código 0810174012323)** no está disponible en la base de datos actual para proporcionar valores de energía, proteínas y azúcar por 100 g o 100 ml. Si necesitas información específica, por favor compartas más detalles o verifica si el producto está disponible en tiendas o plataformas online.
+base 5/5 | 14.55s | all_correct=False
+  Expected: Energía: 113 kcal; proteínas: 20 g; azúcar: 0.5 g.
+  Predicted: Los valores de energía, proteínas y azúcar del producto **Pois & Fèves Curry (código 990530101090577420)** por **100 g o 100 ml** no están disponibles en la base de datos actual. Si necesitas información específica, por favor proporciona más detalles o verifica el producto en una tienda online.
+{
+  "examples": 5,
+  "exact_match": {
+    "correct": 0,
+    "total": 5,
+    "accuracy_pct": 0.0
+  },
+  "format_correct": {
+    "correct": 0,
+    "total": 5,
+    "accuracy_pct": 0.0
+  },
+  "all_nutrients_correct": {
+    "correct": 0,
+    "total": 5,
+    "accuracy_pct": 0.0
+  },
+  "per_nutrient": {
+    "energy": {
+      "correct": 0,
+      "total": 5,
+      "accuracy_pct": 0.0,
+      "parsed": 0,
+      "missing_or_invalid": 5,
+      "mae_parsed_only": null
+    },
+    "protein": {
+      "correct": 0,
+      "total": 5,
+      "accuracy_pct": 0.0,
+      "parsed": 0,
+      "missing_or_invalid": 5,
+      "mae_parsed_only": null
+    },
+    "sugar": {
+      "correct": 0,
+      "total": 5,
+      "accuracy_pct": 0.0,
+      "parsed": 0,
+      "missing_or_invalid": 5,
+      "mae_parsed_only": null
+    }
+  },
+  "nutrient_accuracy": {
+    "correct": 0,
+    "total": 15,
+    "accuracy_pct": 0.0
+  },
+  "mean_seconds": 13.08648961400031
+}
+
+Results: results/baseline.json
+	Command being timed: "python -u evaluate_lora.py --mode base --splits train dev --output results/baseline.json"
+	User time (seconds): 3739.03
+	System time (seconds): 21.18
+	Percent of CPU this job got: 561%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:09.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4793900
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 8337
+	Minor (reclaiming a frame) page faults: 942572
+	Voluntary context switches: 64928
+	Involuntary context switches: 4411
+	Swaps: 0
+	File system inputs: 3390288
+	File system outputs: 296
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
