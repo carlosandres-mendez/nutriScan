@@ -4,7 +4,7 @@
 
 A small-scale, reproducible experiment in parameter-efficient fine-tuning for food nutrition question answering on limited computational resources.
 
-**Project status:** In development — environment verified and initial dataset extraction tested; expanded dataset, training, comparative results and publication pending confirmation.
+**Project status:** In development — 65-product dataset, baseline, LoRA training (3 epochs, best epoch 2) and development comparison completed; hybrid LoRA + structured RAG demo available (`demo_nutriscan.py`); final test, hybrid evaluation and Hugging Face publication pending.
 
 ## 1. Project description
 
@@ -221,6 +221,55 @@ No measured results are available yet. Replace `Pending` with actual values afte
 | Rephrased prompts: nutrient accuracy (120) | Pending | Pending |
 
 Save individual predictions, expected answers, scores, timing, training logs and configuration in `results/`. Report both positive and negative findings. The final test is not a tuning set.
+
+## Hybrid architecture: LoRA + structured RAG
+
+Initial experiments showed that LoRA fine-tuning strongly improved the response structure of Qwen3-0.6B (format accuracy 0% → 100% on development products), but did not teach product-specific nutritional facts (0/15 correct values on development products; most correct values on training products were zeros).
+
+To address this, NutriScan adds a lightweight Retrieval-Augmented Generation (RAG) layer that combines the existing fine-tuned model with a structured nutritional knowledge base.
+
+### Features
+
+- Natural-language questions about food products.
+- Product identification by full name or barcode.
+- Retrieval of nutritional records from `food_sample_lora.json` (65 products).
+- Comparisons between up to five products in one question.
+- Response generation with the existing LoRA adapter and the retrieved records as context.
+- CPU-only inference; no additional training or GPU required.
+
+### How it works
+
+`demo_nutriscan.py` finds the products mentioned in the question (exact normalized name or barcode), builds a JSON context with their energy, protein and sugar values, and passes it to Qwen3-0.6B + LoRA with instructions to use only those values. The reference values are printed so the presenter can check the answer.
+
+```bash
+python -u demo_nutriscan.py             # interactive assistant (type "list" to see products)
+python -u demo_nutriscan.py --compare   # also show the other three configurations
+```
+
+Example questions:
+
+- How many calories does Melange Peps contain?
+- How much sugar does Orange smoothie contain?
+- Compare the protein content of Melange Peps and Doritos.
+
+### Experimental comparison
+
+| Configuration | LoRA | External knowledge |
+| --- | :---: | :---: |
+| A. Qwen3 base | No | No |
+| B. Qwen3 + LoRA | Yes | No |
+| C. Qwen3 + RAG | No | Yes |
+| D. NutriScan hybrid | Yes | Yes |
+
+This design separates the contribution of fine-tuning from that of knowledge retrieval. `--compare` shows all four answers for a question; a systematic evaluation of the four configurations on the 20 test products is still pending.
+
+### Limitations and future work
+
+- Small JSON knowledge base and deterministic product identification: a product must be written with its full name or barcode.
+- The LoRA adapter was trained without retrieved context, so it may follow its learned answer format instead of the context; generated answers still require validation against the source.
+- Future work: PostgreSQL integration, Model Context Protocol (MCP), semantic product search, predictive nutritional models and automated response validation.
+
+The main goal is to show how small language models can use external factual knowledge while running on limited computational resources.
 
 ## 9. Reproduce the experiment
 
