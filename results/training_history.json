@@ -1,0 +1,56 @@
+{
+  "config": {
+    "model": "models/qwen3-0.6b",
+    "output": "models/qwen3-food-lora",
+    "results": "results/training_history.json",
+    "epochs": 3,
+    "lr": 0.0002,
+    "rank": 8,
+    "alpha": 16,
+    "threads": 6,
+    "max_length": 256,
+    "seed": 42
+  },
+  "base_model_source": "models/qwen3-0.6b",
+  "versions": {
+    "torch": "2.7.1+cpu",
+    "transformers": "4.53.3",
+    "peft": "0.16.0"
+  },
+  "data_sha256": {
+    "train.jsonl": "ba78ea578edf020f30e2d863f689658bc0ba4065f07fc1bff0f0506ccbb3563a",
+    "dev.jsonl": "9363c1a621fb45b14d5d1aaafef0d050647816a9cfd1b3acd0e85a877fbdc1a9"
+  },
+  "train_examples": 40,
+  "dev_examples": 5,
+  "trainable_parameters": 1146880,
+  "total_parameters": 597196800,
+  "initial_dev_loss": 1.5801949693310646,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7732986615538304,
+      "dev_loss": 0.6665883329606825,
+      "seconds": 110.49674856099591,
+      "saved_best": true
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6079661430786436,
+      "dev_loss": 0.6269421587067265,
+      "seconds": 124.74133418400015,
+      "saved_best": true
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.5584489820162911,
+      "dev_loss": 0.6861611723899841,
+      "seconds": 136.72591002901027,
+      "saved_best": false
+    }
+  ],
+  "best_epoch": 2,
+  "best_dev_loss": 0.6269421587067265,
+  "completed": true,
+  "elapsed_seconds": 385.0514419070096
+}

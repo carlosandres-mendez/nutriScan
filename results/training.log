@@ -1,0 +1,151 @@
+Loading base model on CPU (FP32)...
+trainable params: 1,146,880 || all params: 597,196,800 || trainable%: 0.1920
+Initial dev loss: 1.580195
+Epoch 1/3 | Step 1/120 | Loss=1.7590 | 3.37s
+Epoch 1/3 | Step 2/120 | Loss=1.4834 | 2.38s
+Epoch 1/3 | Step 3/120 | Loss=1.1908 | 2.83s
+Epoch 1/3 | Step 4/120 | Loss=1.1676 | 2.59s
+Epoch 1/3 | Step 5/120 | Loss=1.0980 | 2.50s
+Epoch 1/3 | Step 6/120 | Loss=0.8175 | 2.60s
+Epoch 1/3 | Step 7/120 | Loss=0.8858 | 2.56s
+Epoch 1/3 | Step 8/120 | Loss=0.8722 | 2.46s
+Epoch 1/3 | Step 9/120 | Loss=0.6710 | 2.69s
+Epoch 1/3 | Step 10/120 | Loss=0.6372 | 2.45s
+Epoch 1/3 | Step 11/120 | Loss=0.5619 | 2.60s
+Epoch 1/3 | Step 12/120 | Loss=1.1691 | 2.55s
+Epoch 1/3 | Step 13/120 | Loss=0.9438 | 2.62s
+Epoch 1/3 | Step 14/120 | Loss=0.7417 | 2.53s
+Epoch 1/3 | Step 15/120 | Loss=0.7792 | 2.55s
+Epoch 1/3 | Step 16/120 | Loss=1.0115 | 2.68s
+Epoch 1/3 | Step 17/120 | Loss=0.7796 | 2.53s
+Epoch 1/3 | Step 18/120 | Loss=0.7284 | 2.61s
+Epoch 1/3 | Step 19/120 | Loss=0.6685 | 2.77s
+Epoch 1/3 | Step 20/120 | Loss=0.7956 | 2.49s
+Epoch 1/3 | Step 21/120 | Loss=0.9194 | 2.56s
+Epoch 1/3 | Step 22/120 | Loss=0.5114 | 2.58s
+Epoch 1/3 | Step 23/120 | Loss=0.7276 | 2.77s
+Epoch 1/3 | Step 24/120 | Loss=0.7625 | 2.54s
+Epoch 1/3 | Step 25/120 | Loss=0.1809 | 2.62s
+Epoch 1/3 | Step 26/120 | Loss=0.6021 | 2.61s
+Epoch 1/3 | Step 27/120 | Loss=0.4242 | 2.46s
+Epoch 1/3 | Step 28/120 | Loss=0.7302 | 2.55s
+Epoch 1/3 | Step 29/120 | Loss=0.6377 | 2.72s
+Epoch 1/3 | Step 30/120 | Loss=0.5648 | 2.56s
+Epoch 1/3 | Step 31/120 | Loss=0.5229 | 2.65s
+Epoch 1/3 | Step 32/120 | Loss=0.6190 | 2.51s
+Epoch 1/3 | Step 33/120 | Loss=0.4422 | 2.40s
+Epoch 1/3 | Step 34/120 | Loss=0.5870 | 2.56s
+Epoch 1/3 | Step 35/120 | Loss=0.6088 | 2.66s
+Epoch 1/3 | Step 36/120 | Loss=0.6831 | 2.60s
+Epoch 1/3 | Step 37/120 | Loss=0.8317 | 3.14s
+Epoch 1/3 | Step 38/120 | Loss=0.1755 | 2.37s
+Epoch 1/3 | Step 39/120 | Loss=0.5518 | 2.53s
+Epoch 1/3 | Step 40/120 | Loss=0.4598 | 2.35s
+Epoch 1: train_loss=0.773299 dev_loss=0.666588 best=True
+Epoch 2/3 | Step 41/120 | Loss=0.5965 | 2.55s
+Epoch 2/3 | Step 42/120 | Loss=0.7813 | 2.54s
+Epoch 2/3 | Step 43/120 | Loss=0.4872 | 2.64s
+Epoch 2/3 | Step 44/120 | Loss=0.5353 | 2.65s
+Epoch 2/3 | Step 45/120 | Loss=0.6925 | 2.44s
+Epoch 2/3 | Step 46/120 | Loss=0.6420 | 2.81s
+Epoch 2/3 | Step 47/120 | Loss=0.5619 | 2.56s
+Epoch 2/3 | Step 48/120 | Loss=0.5562 | 2.71s
+Epoch 2/3 | Step 49/120 | Loss=0.6224 | 2.40s
+Epoch 2/3 | Step 50/120 | Loss=0.5512 | 2.73s
+Epoch 2/3 | Step 51/120 | Loss=0.3746 | 2.50s
+Epoch 2/3 | Step 52/120 | Loss=0.5193 | 2.85s
+Epoch 2/3 | Step 53/120 | Loss=0.6380 | 2.69s
+Epoch 2/3 | Step 54/120 | Loss=0.5412 | 2.80s
+Epoch 2/3 | Step 55/120 | Loss=0.9858 | 2.96s
+Epoch 2/3 | Step 56/120 | Loss=0.5669 | 2.75s
+Epoch 2/3 | Step 57/120 | Loss=1.0479 | 3.31s
+Epoch 2/3 | Step 58/120 | Loss=0.5029 | 2.99s
+Epoch 2/3 | Step 59/120 | Loss=0.6034 | 2.80s
+Epoch 2/3 | Step 60/120 | Loss=0.7191 | 5.66s
+Epoch 2/3 | Step 61/120 | Loss=0.5370 | 3.21s
+Epoch 2/3 | Step 62/120 | Loss=0.6827 | 3.56s
+Epoch 2/3 | Step 63/120 | Loss=0.4625 | 3.75s
+Epoch 2/3 | Step 64/120 | Loss=0.5959 | 3.06s
+Epoch 2/3 | Step 65/120 | Loss=0.5642 | 2.81s
+Epoch 2/3 | Step 66/120 | Loss=0.7333 | 2.73s
+Epoch 2/3 | Step 67/120 | Loss=0.1287 | 3.08s
+Epoch 2/3 | Step 68/120 | Loss=0.8765 | 2.94s
+Epoch 2/3 | Step 69/120 | Loss=0.5312 | 3.00s
+Epoch 2/3 | Step 70/120 | Loss=0.8495 | 3.25s
+Epoch 2/3 | Step 71/120 | Loss=0.0513 | 2.62s
+Epoch 2/3 | Step 72/120 | Loss=0.4220 | 2.59s
+Epoch 2/3 | Step 73/120 | Loss=0.5304 | 2.68s
+Epoch 2/3 | Step 74/120 | Loss=0.3399 | 2.40s
+Epoch 2/3 | Step 75/120 | Loss=0.8925 | 2.60s
+Epoch 2/3 | Step 76/120 | Loss=0.7521 | 2.60s
+Epoch 2/3 | Step 77/120 | Loss=0.6056 | 2.61s
+Epoch 2/3 | Step 78/120 | Loss=0.5760 | 2.41s
+Epoch 2/3 | Step 79/120 | Loss=0.4361 | 2.43s
+Epoch 2/3 | Step 80/120 | Loss=0.6807 | 3.36s
+Epoch 2: train_loss=0.607966 dev_loss=0.626942 best=True
+Epoch 3/3 | Step 81/120 | Loss=0.5547 | 2.49s
+Epoch 3/3 | Step 82/120 | Loss=0.4132 | 3.41s
+Epoch 3/3 | Step 83/120 | Loss=0.5026 | 4.39s
+Epoch 3/3 | Step 84/120 | Loss=0.7826 | 3.65s
+Epoch 3/3 | Step 85/120 | Loss=0.4810 | 3.28s
+Epoch 3/3 | Step 86/120 | Loss=0.3582 | 4.70s
+Epoch 3/3 | Step 87/120 | Loss=0.7320 | 3.44s
+Epoch 3/3 | Step 88/120 | Loss=0.0901 | 5.70s
+Epoch 3/3 | Step 89/120 | Loss=0.5310 | 4.04s
+Epoch 3/3 | Step 90/120 | Loss=0.5863 | 3.07s
+Epoch 3/3 | Step 91/120 | Loss=0.5492 | 3.01s
+Epoch 3/3 | Step 92/120 | Loss=0.5890 | 2.70s
+Epoch 3/3 | Step 93/120 | Loss=0.2933 | 3.41s
+Epoch 3/3 | Step 94/120 | Loss=0.7717 | 4.34s
+Epoch 3/3 | Step 95/120 | Loss=0.5093 | 4.67s
+Epoch 3/3 | Step 96/120 | Loss=0.5257 | 2.78s
+Epoch 3/3 | Step 97/120 | Loss=0.6720 | 3.08s
+Epoch 3/3 | Step 98/120 | Loss=0.5701 | 2.72s
+Epoch 3/3 | Step 99/120 | Loss=0.4112 | 2.94s
+Epoch 3/3 | Step 100/120 | Loss=0.6485 | 4.03s
+Epoch 3/3 | Step 101/120 | Loss=0.6534 | 2.60s
+Epoch 3/3 | Step 102/120 | Loss=0.5140 | 2.77s
+Epoch 3/3 | Step 103/120 | Loss=0.6286 | 2.86s
+Epoch 3/3 | Step 104/120 | Loss=0.4837 | 3.07s
+Epoch 3/3 | Step 105/120 | Loss=0.5435 | 3.16s
+Epoch 3/3 | Step 106/120 | Loss=0.6005 | 3.03s
+Epoch 3/3 | Step 107/120 | Loss=0.5526 | 3.18s
+Epoch 3/3 | Step 108/120 | Loss=0.5840 | 3.47s
+Epoch 3/3 | Step 109/120 | Loss=0.4930 | 3.93s
+Epoch 3/3 | Step 110/120 | Loss=0.5264 | 2.66s
+Epoch 3/3 | Step 111/120 | Loss=0.3494 | 2.60s
+Epoch 3/3 | Step 112/120 | Loss=0.5588 | 3.25s
+Epoch 3/3 | Step 113/120 | Loss=0.8691 | 2.77s
+Epoch 3/3 | Step 114/120 | Loss=0.5339 | 2.83s
+Epoch 3/3 | Step 115/120 | Loss=0.0504 | 2.56s
+Epoch 3/3 | Step 116/120 | Loss=0.4353 | 2.73s
+Epoch 3/3 | Step 117/120 | Loss=0.6971 | 2.78s
+Epoch 3/3 | Step 118/120 | Loss=0.5040 | 2.85s
+Epoch 3/3 | Step 119/120 | Loss=0.8136 | 2.60s
+Epoch 3/3 | Step 120/120 | Loss=0.9153 | 2.88s
+Epoch 3: train_loss=0.558449 dev_loss=0.686161 best=False
+Best trained epoch: 2; dev loss: 0.626942 (base: 1.580195)
+Adapter: models/qwen3-food-lora | History: results/training_history.json
+	Command being timed: "python -u train_lora.py --epochs 3 --lr 0.0002 --rank 8 --alpha 16 --threads 6 --output models/qwen3-food-lora --results results/training_history.json"
+	User time (seconds): 2155.46
+	System time (seconds): 63.21
+	Percent of CPU this job got: 559%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:36.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4800076
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 8467
+	Minor (reclaiming a frame) page faults: 8694269
+	Voluntary context switches: 55332
+	Involuntary context switches: 4588
+	Swaps: 0
+	File system inputs: 3409504
+	File system outputs: 80208
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
