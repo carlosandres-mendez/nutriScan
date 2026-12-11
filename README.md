@@ -4,7 +4,7 @@
 
 A small-scale, reproducible experiment in parameter-efficient fine-tuning for food nutrition question answering on limited computational resources.
 
-**Project status:** In development — 65-product dataset, baseline, LoRA training (3 epochs, best epoch 2) and development comparison completed; hybrid LoRA + structured RAG demo available (`demo_nutriscan.py`); final test, hybrid evaluation and Hugging Face publication pending.
+**Project status:** In development — 65-product dataset, baseline, LoRA training (3 epochs, best epoch 2) and development comparison completed; hybrid LoRA + structured RAG demo available (`demo_nutriscan.py`); final test of the four configurations completed (base, LoRA, RAG, LoRA + RAG); Hugging Face publication pending.
 
 ## 1. Project description
 
@@ -196,29 +196,31 @@ Missing, ambiguous, non-finite or incorrectly unit-labeled predictions count as 
 
 ### Final test results — 20 unseen products
 
-No measured results are available yet. Replace `Pending` with actual values after evaluation.
+Measured on the 20 held-out products (60 nutritional targets), CPU only, greedy decoding, no external context. The hybrid configurations are reported in [Final experimental results](#final-experimental-results).
 
 | Metric | Unmodified Qwen3-0.6B | LoRA fine-tuned | Difference |
 | --- | --- | --- | --- |
-| Exact Match (20) | Pending | Pending | — |
-| Energy accuracy (20) | Pending | Pending | — |
-| Protein accuracy (20) | Pending | Pending | — |
-| Sugar accuracy (20) | Pending | Pending | — |
-| Overall nutrient accuracy (60) | Pending | Pending | — |
-| Energy MAE (kcal) | Pending | Pending | — |
-| Protein MAE (g) | Pending | Pending | — |
-| Sugar MAE (g) | Pending | Pending | — |
-| Format accuracy / parse coverage | Pending | Pending | — |
-| Mean inference latency (s) | Pending | Pending | — |
+| Exact Match (20) | 0% | 0% | 0 |
+| Energy accuracy (20) | 0% | 0% | 0 |
+| Protein accuracy (20) | 0% | 0% | 0 |
+| Sugar accuracy (20) | 0% | 5% (1/20) | +5 pp |
+| Overall nutrient accuracy (60) | 0/60 | 1/60 (1.67%) | +1 |
+| Energy MAE (kcal) | 38.00* | 173.78 | — |
+| Protein MAE (g) | 15.50* | 12.49 | — |
+| Sugar MAE (g) | 37.00* | 13.04 | — |
+| Format accuracy / parse coverage | 0% / 3 of 60 | 100% / 60 of 60 | +100 pp |
+| Mean inference latency (s) | 15.09 | 5.30 | −9.79 |
+
+\* Base-model MAE is computed from a single parseable value per nutrient and is not comparable with the LoRA column.
 
 ### Recall and paraphrase diagnostics
 
 | Evaluation | Unmodified Qwen3-0.6B | LoRA fine-tuned |
 | --- | --- | --- |
 | Training prompts: exact match (40) | Pending | Pending |
-| Training prompts: nutrient accuracy (120) | Pending | Pending |
+| Training prompts: nutrient accuracy (120) | 0/120 | 10/120 (only 2 non-zero values) |
 | Rephrased prompts about trained products: exact match (40) | Pending | Pending |
-| Rephrased prompts: nutrient accuracy (120) | Pending | Pending |
+| Rephrased prompts: nutrient accuracy (120) | 0/120 | 7/120 (all zero values) |
 
 Save individual predictions, expected answers, scores, timing, training logs and configuration in `results/`. Report both positive and negative findings. The final test is not a tuning set.
 
@@ -252,20 +254,48 @@ Example questions:
 - How much sugar does Orange smoothie contain?
 - Compare the protein content of Melange Peps and Doritos.
 
-### Experimental comparison
+### Final experimental results
 
-| Configuration | LoRA | External knowledge |
-| --- | :---: | :---: |
-| A. Qwen3 base | No | No |
-| B. Qwen3 + LoRA | Yes | No |
-| C. Qwen3 + RAG | No | Yes |
-| D. NutriScan hybrid | Yes | Yes |
+The four configurations were evaluated on the same 20 test products, which were not used in LoRA training (3 nutrients each, 60 targets per configuration), locally on CPU. The RAG configurations retrieve the product records from the JSON knowledge base before generating.
 
-This design separates the contribution of fine-tuning from that of knowledge retrieval. `--compare` shows all four answers for a question; a systematic evaluation of the four configurations on the 20 test products is still pending.
+| Metric | A. Qwen3 base | B. Qwen3 + LoRA | C. Qwen3 + RAG | D. NutriScan (LoRA + RAG) |
+| --- | --- | --- | --- | --- |
+| Exact Match | 0% | 0% | 0% | 10% |
+| Response format accuracy | 0% | 100% | 0% | 100% |
+| Energy accuracy | 0% | 0% | 100% | 100% |
+| Protein accuracy | 0% | 0% | 100% | 100% |
+| Sugar accuracy | 0% | 5% | 100% | 100% |
+| Correct nutritional values | 0/60 | 1/60 | 60/60 | 60/60 |
+| All nutrients correct | 0% | 0% | 100% | 100% |
+| Energy MAE (kcal) | 38.00* | 173.78 | 0.00 | 0.00 |
+| Protein MAE (g) | 15.50* | 12.49 | 0.00 | 0.00 |
+| Sugar MAE (g) | 37.00* | 13.04 | 0.00 | 0.00 |
+| Parsed nutritional values | 3/60 | 60/60 | 60/60 | 60/60 |
+| Mean inference time | 15.09 s | 5.30 s | 11.32 s | 8.71 s |
+
+\* MAE uses parsed values under relaxed criteria; the base model produced only one parseable value per nutrient, so its MAE is not comparable. Strict and relaxed nutritional accuracy were identical for every configuration.
+
+Knowledge retrieval: 20 of 20 products retrieved and uniquely identified (100%).
+
+**Key findings**
+
+- **LoRA** raised response format accuracy from 0% to 100%, but without external knowledge it recalled almost no facts (1/60).
+- **Structured RAG** raised nutritional accuracy to 100% by giving the model the relevant records.
+- **The hybrid** is the only configuration with both 100% nutritional accuracy and 100% format accuracy.
+- **Efficiency:** NutriScan answered about 23% faster than base + RAG and about 42% faster than the base model, without extra fine-tuning or a GPU.
+
+LoRA and RAG are complementary: LoRA shapes the response and task behaviour, RAG supplies product-specific facts.
+
+Results and logs: `results/hybrid_test.json`, `results/hybrid_test.log`. To reproduce:
+
+```bash
+python -u evaluate_nutriscan.py --threads 6 --output results/hybrid_test_new.json
+```
 
 ### Limitations and future work
 
-- Small JSON knowledge base and deterministic product identification: a product must be written with its full name or barcode.
+- Small evaluation (20 test products). Their records were in the knowledge base, so the results show retrieval and context use, not memorization or prediction of unknown nutritional facts.
+- Small JSON knowledge base and deterministic product identification: a product must be written with its full name or barcode. Ambiguous names, missing records, complex questions and multi-product comparisons still need evaluation.
 - The LoRA adapter was trained without retrieved context, so it may follow its learned answer format instead of the context; generated answers still require validation against the source.
 - Future work: PostgreSQL integration, Model Context Protocol (MCP), semantic product search, predictive nutritional models and automated response validation.
 
