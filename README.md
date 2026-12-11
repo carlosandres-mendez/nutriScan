@@ -48,10 +48,10 @@ Replace the placeholders with confirmed team members. Multiple roles may be assi
 
 | Photo | Team member | University | Contact | Role |
 | --- | --- | --- | --- | --- |
-| Pending | [Memberrr name] | [University] | [Email or LinkedIn] | Project coordination and repository management |
-| Pending | [Member name] | [University] | [Email or LinkedIn] | Data engineering and dataset validation |
-| Pending | [Member name] | [University] | [Email or LinkedIn] | Model training and computational infrastructure |
-| Pending | [Member name] | [University] | [Email or LinkedIn] | Evaluation, documentation and presentation |
+| Pending | Carlos Andres Mendéz | Universidad de Costa Rica | carlosandres.mendez@ucr.ac.cr | Project coordination and repository management |
+| Pending | Luis Gustavo Esquivel | Universidad de Costa Rica | luis.esquivel@ucr.ac.cr | Data engineering and dataset validation |
+| Pending | Jason Murillo | Universidad de Costa Rica | jason.murillo@ucr.ac.cr | Model training and computational infrastructure |
+| Pending | Victor Mata Quiros | Universidad Nacional | victor.mata.quiros@est.una.ac.cr | Evaluation, documentation and presentation |
 
 Suggested photo location: `docs/team/`. Example Markdown after uploading a photo: `![Member name](docs/team/member-name.jpg)`.
 
