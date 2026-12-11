@@ -48,7 +48,7 @@ Replace the placeholders with confirmed team members. Multiple roles may be assi
 
 | Photo | Team member | University | Contact | Role |
 | --- | --- | --- | --- | --- |
-| Pending | [Member name] | [University] | [Email or LinkedIn] | Project coordination and repository management |
+| Pending | [Memberrr name] | [University] | [Email or LinkedIn] | Project coordination and repository management |
 | Pending | [Member name] | [University] | [Email or LinkedIn] | Data engineering and dataset validation |
 | Pending | [Member name] | [University] | [Email or LinkedIn] | Model training and computational infrastructure |
 | Pending | [Member name] | [University] | [Email or LinkedIn] | Evaluation, documentation and presentation |
